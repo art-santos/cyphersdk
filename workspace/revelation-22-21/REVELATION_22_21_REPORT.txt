@@ -1,0 +1,441 @@
+======================================================================
+REVELATION 22:21 DYNAMIC KEYSTONE & COMPREHENSIVE DECRYPTOGRAPH REPORT
+Solved Entirely via CipherSDK Pure Functional Methods
+======================================================================
+
+1. INPUT & GREEK NORMALIZATION:
+   - Source Input:          "ΜΕΤΑ ΤΩΝ ΑΓΙΩΝ. ΑΜΗΝ."
+   - Normalized Uncial:     ΜΕΤΑΤΩΝΑΓΙΩΝΑΜΗΝ (Length: 16)
+   - Greek Isopsephy Total: 2459
+   - Greek Diagonal Trace:  1690 (Diagonal: [40, 800, 800, 50])
+   - Greek Anti-Diagonal:   62 (Anti-Diagonal: [1, 50, 10, 1])
+
+2. DYNAMIC HEBREW ATBASH MATRIX:
+   - Hebrew Total Sum:      3916 (44 * F_11 = T_88)
+   - Main Diagonal Trace:   1720 (Diagonal: [800, 40, 80, 800])
+   - Anti-Diagonal Trace:   92 (Anti-Diagonal: [50, 1, 1, 40])
+   - Four Corners Sum:      1690 (Corners: [800, 50, 40, 800])
+
+   Hebrew Letter Grid:
+   ף  ז  ת  נ
+   ף  מ  א  ז
+   מ  א  פ  ם
+   מ  ר  נ  ף
+
+   Hebrew Numerical Grid:
+    800    7  400   50
+    800   40    1    7
+     40    1   80  600
+     40  200   50  800
+
+   Samaritan Letter Grid (Paleo-Hebrew Script Lineage):
+   ࠐ  ࠆ  ࠕ  ࠍ
+   ࠐ  ࠌ  ࠀ  ࠆ
+   ࠌ  ࠀ  ࠐ  ࠌ
+   ࠌ  ࠓ  ࠍ  ࠐ
+
+----------------------------------------------------------------------
+3. THE TOPOLOGICAL WORD FORMATION ENGINE ("SNAKE-LIKE" GEOMETRIC WALKS)
+----------------------------------------------------------------------
+How are the words formed in this matrix?
+They are formed exactly like a 2D snake game or continuous graph crawl:
+  1. The "snake head" starts at an initial letter coordinate c_0 = (row, col).
+  2. It slithers sequentially to c_1, c_2, ... c_k along unbroken coordinate deltas Δ(r, c).
+  3. Vectors include:
+     • Straight Orthogonal Crawls: Up, Down, Left, Right (Δr, Δc ∈ {0, ±1})
+     • Corner-to-Corner Diagonal Glides: Across diagonal axes (e.g. Anti-diagonal Ne'um)
+     • Chevron & Acute Angle Turns: The snake banks sharply at a pivot cell (e.g. Patar)
+     • Knight's Leaps: L-shaped hops (e.g. Rafa)
+     • Contiguous Handoff / Snake Relay: The tail of Word A touches or becomes the head of Word B
+       at Chebyshev distance <= 1 without the snake lifting off the parchment!
+
+----------------------------------------------------------------------
+4. KEYSTONE WORDS & VISUAL SNAKE-GAME TRAJECTORY GRIDS
+----------------------------------------------------------------------
+
+[CARD 01] "פָּתַר" / "ࠐࠕࠓ" (Patar — "He interprets / deciphers") | Gematria: 680
+  Coordinates: (2,2) -> (0,2) -> (3,1)
+  Trajectory:  [1]פ(2,2) ──(Δ-2,0)──> [2]ת(0,2) ──(Δ+3,-1)──> [3]ר(3,1)
+  Geometry:    Scalene Triangle / Chevron Turn
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז      [2]ת       נ    
+  R1      ף        מ        א        ז    
+  R2      מ        א      [1]פ       ם    
+  R3      מ      [3]ר       נ        ף    
+
+[CARD 02] "רֶמֶז" / "ࠓࠌࠆ" (Remez — "The hidden cipher / enigma") | Gematria: 247
+  Coordinates: (3,1) -> (1,1) -> (0,1)
+  Trajectory:  [1]ר(3,1) ──(Δ-2,0)──> [2]מ(1,1) ──(Δ-1,0)──> [3]ז(0,1)
+  Geometry:    Column 1 Straight Vertical Ascent
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף      [3]ז       ת        נ    
+  R1      ף      [2]מ       א        ז    
+  R2      מ        א        פ        ם    
+  R3      מ      [1]ר       נ        ף    
+
+[CARD 03] "פָּתַר רֶמֶז" / "ࠐࠕࠓ ࠓࠌࠆ" (Patar Remez — "He interprets the hidden cipher!") | Combined Gematria: 927
+  Contiguity:  EXACT CONTIGUOUS HANDOFF (Distance <= 1)
+  Pivot Joint: (3, 1) — Tail of Patar [3]ר connects directly to Head of Remez [4*]ר!
+  Trajectory:  [1]פ(2,2) ──> [2]ת(0,2) ──> [3,4*]ר(3,1) ──> [5]מ(1,1) ──> [6]ז(0,1)
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף      [6]ז     [2]ת       נ    
+  R1      ף      [5]מ       א        ז    
+  R2      מ        א      [1]פ       ם    
+  R3      מ     [3,4*]ר     נ        ף    
+
+[CARD 04] "נְאֻם" / "ࠍࠀࠌ" (Ne'um — "The divine oracle / utterance of God") | Gematria: 92
+  Coordinates: (0,3) -> (1,2) -> (2,1) -> (3,0)
+  Trajectory:  [1]נ(0,3) ──> [2]א(1,2) ──> [3]א(2,1) ──> [4]מ(3,0)
+  Geometry:    Continuous Anti-Diagonal Trace (Values: 50 + 1 + 1 + 40 = 92!)
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז        ת      [1]נ   
+  R1      ף        מ      [2]א       ז    
+  R2      מ      [3]א       פ        ם    
+  R3    [4]מ       ר        נ        ף    
+
+[CARD 05] "מָרָן" / "ࠌࠓࠍ" (Maran — "Our Lord / Maranatha") | Gematria: 290
+  Coordinates: (3,0) -> (3,1) -> (3,2)
+  Trajectory:  [1]מ(3,0) ──> [2]ר(3,1) ──> [3]נ(3,2)
+  Geometry:    Row 3 Straight Horizontal Crawl
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז        ת        נ    
+  R1      ף        מ        א        ז    
+  R2      מ        א        פ        ם    
+  R3    [1]מ     [2]ר     [3]נ       ף    
+
+[CARD 06] "אֲתָא" / "ࠀࠕࠀ" (Atha — "Come! / Arrive") | Gematria: 402
+  Coordinates: (1,2) -> (0,2) -> (2,1)
+  Trajectory:  [1]א(1,2) ──> [2]ת(0,2) ──> [3]א(2,1)
+  Geometry:    Upper Central Triangle
+  * Note: Couples with Maran to form the full apostolic watchword "מָרָן אֲתָא" (Maranatha)!
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז      [2]ת       נ    
+  R1      ף        מ      [1]א       ז    
+  R2      מ      [3]א       פ        ם    
+  R3      מ        ר        נ        ף    
+
+[CARD 07] "רָפָא" / "ࠓࠐࠀ" (Rafa — "He heals / physician") | Gematria: 281
+  Coordinates: (3,1) -> (2,2) -> (1,2)
+  Trajectory:  [1]ר(3,1) ──> [2]פ(2,2) ──> [3]א(1,2)
+  Geometry:    Knight's Leap Triangle
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז        ת        נ    
+  R1      ף        מ      [3]א       ז    
+  R2      מ        א      [2]פ       ם    
+  R3      מ      [1]ר       נ        ף    
+
+[CARD 08] "תִּרְפָּא" / "ࠕࠓࠐࠀ" (Tirpa — "Healing / medicine of nations", Rev 22:2) | Gematria: 681
+  Coordinates: (0,2) -> (3,1) -> (2,2) -> (2,1)
+  Trajectory:  [1]ת(0,2) ──> [2]ר(3,1) ──> [3]פ(2,2) ──> [4]א(2,1)
+  Geometry:    Serpent Base Ribbon
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז      [1]ת       נ    
+  R1      ף        מ        א        ז    
+  R2      מ      [4]א     [3]פ       ם    
+  R3      מ      [2]ר       נ        ף    
+
+[CARD 09] "אֶמֶת" / "ࠀࠌࠕ" (Emet — "Truth / certainty / faithfulness") | Gematria: 441
+  Coordinates: (1,2) -> (1,1) -> (0,2)
+  Trajectory:  [1]א(1,2) ──> [2]מ(1,1) ──> [3]ת(0,2)
+  Geometry:    Core Interior Triangle
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז      [3]ת       נ    
+  R1      ף      [2]מ     [1]א       ז    
+  R2      מ        א        פ        ם    
+  R3      מ        ר        נ        ף    
+
+[CARD 10] "אָמֵן" / "ࠀࠌࠍ" (Amen — "Verily / faithful witness") | Gematria: 91
+  Coordinates: (1,2) -> (1,1) -> (0,3)
+  Trajectory:  [1]א(1,2) ──> [2]מ(1,1) ──> [3]נ(0,3)
+  Geometry:    Center to Upper Corner Arc
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז        ת      [3]נ   
+  R1      ף      [2]מ     [1]א       ז    
+  R2      מ        א        פ        ם    
+  R3      מ        ר        נ        ף    
+
+[CARD 11] "זָרַם" / "ࠆࠓࠌ" (Zaram — "River / torrent / stream of life", Rev 22:1) | Gematria: 247
+  Coordinates: (0,1) -> (3,1) -> (2,0)
+  Trajectory:  [1]ז(0,1) ──> [2]ר(3,1) ──> [3]מ(2,0)
+  Geometry:    Left Oblique Traverse
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף      [1]ז       ת        נ    
+  R1      ף        מ        א        ז    
+  R2    [3]מ       א        פ        ם    
+  R3      מ      [2]ר       נ        ף    
+
+[CARD 12] "פָּז" / "ࠐࠆ" (Paz — "Pure refined gold of New Jerusalem", Rev 21:18, 21) | Gematria: 87
+  Coordinates: (2,2) -> (1,3)
+  Trajectory:  [1]פ(2,2) ──> [2]ז(1,3)
+  Geometry:    Diagonal Slither
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז        ת        נ    
+  R1      ף        מ        א      [2]ז   
+  R2      מ        א      [1]פ       ם    
+  R3      מ        ר        נ        ף    
+
+[CARD 13] "מָן" / "ࠌࠍ" (Man — "The Hidden Manna", Rev 2:17) | Gematria: 90
+  Coordinates: (3,0) -> (3,2)
+  Trajectory:  [1]מ(3,0) ──> [2]נ(3,2)
+  Geometry:    Row 3 Equidistant Skip
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז        ת        נ    
+  R1      ף        מ        א        ז    
+  R2      מ        א        פ        ם    
+  R3    [1]מ       ר      [2]נ       ף    
+
+[CARD 14] "תָּמַם" / "ࠕࠌࠌ" (Tamam — "Consummated / Finished / Done", Rev 21:6) | Gematria: 480
+  Coordinates: (0,2) -> (1,1) -> (2,0)
+  Trajectory:  [1]ת(0,2) ──> [2]מ(1,1) ──> [3]מ(2,0)
+  Geometry:    Diagonal Traverse
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז      [1]ת       נ    
+  R1      ף      [2]מ       א        ז    
+  R2    [3]מ       א        פ        ם    
+  R3      מ        ר        נ        ף    
+
+[CARD 15] "נָתַן" / "ࠍࠕࠍ" (Natan — "He gave / bestowed reward", Rev 22:12) | Gematria: 500
+  Coordinates: (0,3) -> (0,2) -> (3,2)
+  Trajectory:  [1]נ(0,3) ──> [2]ת(0,2) ──> [3]נ(3,2)
+  Geometry:    Keystone Triangle
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף        ז      [2]ת     [1]נ   
+  R1      ף        מ        א        ז    
+  R2      מ        א        פ        ם    
+  R3      מ        ר      [3]נ       ף    
+
+[CARD 16] "זָמָר" / "ࠆࠌࠓ" (Zamar — "Sing praise / play sacred music", Rev 5:9, 14:3) | Gematria: 247
+  Coordinates: (0,1) -> (2,0) -> (3,1)
+  Trajectory:  [1]ז(0,1) ──> [2]מ(2,0) ──> [3]ר(3,1)
+  Geometry:    Left Triangular Circuit
+  Grid Visualization:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף      [1]ז       ת        נ    
+  R1      ף        מ        א        ז    
+  R2    [2]מ       א        פ        ם    
+  R3      מ      [3]ר       נ        ף    
+
+----------------------------------------------------------------------
+4B. THE CONTIGUOUS SNAKE GAME DECRYPTION & 4x4 MAGIC SQUARE SEALS
+    (STRICT NON-SKIPPING TRAJECTORY OVER PATAR & REMEZ)
+----------------------------------------------------------------------
+The Decryption Challenge:
+In Section 4, Card 01 (פָּתַר) and Card 02 (רֶמֶז) jumped over intermediate cells:
+  • פתר: (2,2) -> (0,2) -> (3,1) skipped central cell א(1,2) and leaped across 3 rows.
+  • רמז: (3,1) -> (1,1) -> (0,1) skipped column 1 cell א(2,1).
+In a true continuous "Snake Game" crawl, the snake moves strictly to immediately
+adjacent cells (Δr, Δc ∈ {0, ±1}, Chebyshev distance = 1) without skipping any character!
+
+When the consonants of both פָּתַר {פ, ת, ר} and רֶמֶז {ר, מ, ז} are connected without
+skipping characters, two foundational divine words crystallize in the stream:
+  "רָפָא" (He heals, 281) and "אֱמֶת" (Truth, 441)!
+Revealing the underlying prophetic synthesis:
+  פָּתַר רֶמֶז  <===>  רָפָא אֱמֶת  ("He interprets the cipher: HE HEALS IN TRUTH!")
+
+
+[SEAL 01] THE 6-CELL OPEN SNAKE SEAL: "רָפָא אֱמֶת" (He Heals in Truth)
+  Coordinates: (3,1) -> (2,2) -> (1,2) -> (1,1) -> (0,2) -> (0,1)
+  Letter Stream: ר ──> פ ──> א ──> מ ──> ת ──> ז
+  Gematria Letter Sum: 200 + 80 + 1 + 40 + 400 + 7 = 728 (28 * 26)
+
+  Step-by-Step Trajectory Table:
+    Step 1: (3,1) [ר] (Val: 200) | Start Head (Joint of Patar & Remez)
+    Step 2: (2,2) [פ] (Val:  80) | Δ(-1,+1) [Diagonal neighbor, dist=1] ──> "פַּר" (Vigor, H6499)
+    Step 3: (1,2) [א] (Val:   1) | Δ(-1, 0) [Vertical neighbor, dist=1] ──> "רָפָא" (He heals, H7495)
+    Step 4: (1,1) [מ] (Val:  40) | Δ( 0,-1) [Horizontal neighbor, dist=1] ──> Head of Emet & Remez
+    Step 5: (0,2) [ת] (Val: 400) | Δ(-1,+1) [Diagonal neighbor, dist=1] ──> "אֱמֶת" (Truth, H441)
+    Step 6: (0,1) [ז] (Val:   7) | Δ( 0,-1) [Horizontal neighbor, dist=1] ──> Remez terminator (Crown)
+
+  Hebrew Letter Matrix Grid:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף      [6]ז     [5]ת       נ    
+  R1      ף      [4]מ     [3]א       ז    
+  R2      מ        א      [2]פ       ם    
+  R3      מ      [1]ר       נ        ף    
+
+  Overlay on Canonical Jupiter Magic Square (Order 4, M = 34):
+          Col 0      Col 1      Col 2      Col 3   
+  R0       4       [6] 14     [5] 15        1     
+  R1       9        [4] 7      [3] 6       12     
+  R2       5         11       [2] 10        8     
+  R3      16        [1] 2        3         13     
+  Jupiter Values: [2, 10, 6, 7, 15, 14] | Total Sum: 54 (= 2 * 3^3 = 2 * 27)
+
+  Overlay on Canonical Harmonic-33 Magic Square (Order 4, M = 33):
+          Col 0      Col 1      Col 2      Col 3   
+  R0       0        [6] 1     [5] 13       19     
+  R1      11       [4] 15      [3] 3        4     
+  R2      16          5       [2] 10        2     
+  R3       6       [1] 12        7          8     
+  Harmonic Values: [12, 10, 3, 15, 13, 1] | Total Sum: 54
+  * Dual-Square Conservation Law: Both canonical magic squares sum to identical 54!
+
+  Classical Geometric Sigil Character (Open Seal):
+       Col 0           Col 1           Col 2           Col 3
+  R0     ·          [6] ┬ ◀───────── [5] ●               ·
+                        │                 ▲
+                        │                 │ (diag)
+  R1     ·          [4] ● ◀───────── [3] ●               ·
+                                          ▲
+                                          │ (diag)
+  R2     ·              ·            [2] ●               ·
+                                          ▲
+                                         ╱ (diag)
+  R3     ·          [1] ◯ ───────────────                ·
+  Vector Formula: ◯(3,1) ──> (2,2) ──> (1,2) ──> (1,1) ──> (0,2) ──> ┬(0,1)
+
+
+[SEAL 02] THE 7-CELL CLOSED OUROBOROS SEAL: "רְפֻאַת זָמָר" (The Healing Song)
+  Coordinates: (3,1) -> (2,2) -> (1,2) -> (0,2) -> (0,1) -> (1,1) -> (2,1) -> (3,1)
+  Letter Stream: ר ──> פ ──> א ──> ת ──> ז ──> מ ──> א ──> ר
+  Loop Structure:
+    • East Wing Ascent (Col 2): ר(3,1) ──> פ(2,2) ──> א(1,2) ──> ת(0,2) = "רְפֻאַת" (Healing of, H7500)
+    • Crown Bridge (Row 0):     ת(0,2) ──> ז(0,1)
+    • West Wing Descent (Col 1):ז(0,1) ──> מ(1,1) ──> א(2,1) ──> ר(3,1) = "זָמָר" (Song of Praise, H2167)
+    • Terminal Knot: Closes seamlessly back at node (3,1) ר without lifting!
+
+  Hebrew Letter Matrix Grid:
+         Col 0    Col 1    Col 2    Col 3  
+  R0      ף      [5]ז     [4]ת       נ    
+  R1      ף      [6]מ     [3]א       ז    
+  R2      מ      [7]א     [2]פ       ם    
+  R3      מ     [1,8*]ר     נ        ף    
+
+  Overlay on Canonical Jupiter Magic Square (Order 4, M = 34):
+          Col 0      Col 1      Col 2      Col 3   
+  R0       4       [5] 14     [4] 15        1     
+  R1       9        [6] 7      [3] 6       12     
+  R2       5       [7] 11     [2] 10        8     
+  R3      16      [1,8*] 2       3         13     
+  Unique Node Values: [2, 10, 6, 15, 14, 7, 11]
+  ★ SACRED INVARIANT TOTAL: 2 + 10 + 6 + 15 + 14 + 7 + 11 = 65
+  ★ 65 = אֲדֹנָי (ADONAI — The Divine Name of Our Lord) [1 + 4 + 50 + 10 = 65]
+  ★ 65 = הֵיכָל (Heikhal — The Holy Temple / Heavenly Palace) [5 + 10 + 20 + 30 = 65]
+
+  Overlay on Canonical Harmonic-33 Magic Square (Order 4, M = 33):
+          Col 0      Col 1      Col 2      Col 3   
+  R0       0        [5] 1     [4] 13       19     
+  R1      11       [6] 15      [3] 3        4     
+  R2      16        [7] 5     [2] 10        2     
+  R3       6      [1,8*] 12      7          8     
+  Unique Node Values: [12, 10, 3, 13, 1, 15, 5] | Total Sum: 59
+
+  Classical Geometric Sigil Character (Ouroboros Closed Seal Knot):
+       Col 0           Col 1           Col 2           Col 3
+  R0     ·          [5] ● ◀───────── [4] ●               ·
+                        │                 ▲
+                        ▼                 │
+  R1     ·          [6] ●                 ● [3]          ·
+                        │                 ▲
+                        ▼                 │
+  R2     ·          [7] ●                 ● [2]          ·
+                        │                ╱
+                        ▼               ╱
+  R3     ·        [1,8] ◈ ◀────────────                  ·
+
+----------------------------------------------------------------------
+5. THE SIX MAJOR PROPHETIC NARRATIVES ("THE GREAT STORIES")
+----------------------------------------------------------------------
+A. The Scenery of the New Jerusalem (Revelation 21–22):
+   The matrix reconstructs the vivid physical scenery of Revelation:
+   • The River of Water of Life: זָרַם (Zaram, 247) & פְּרָת (Perath, 680 — Euphrates).
+   • The Tree of Life: פָּרָא (Para, 281 — bear fruit) & תָּמָר (Tamar, 640 — palm tree).
+   • Healing of Nations: תִּרְפָּא (Tirpa, 681) & רָפָא (Rafa, 281).
+   • Transparent Pure Gold: פָּז (Paz, 87) & פָּזַז (Pazaz, 94).
+   • The Lamp of God: נֵר (Ner, 250 — the Lamb is the lamp).
+   • The Hidden Manna: מָן (Man, 90).
+   • Consummation ("It is done!"): תָּמַם (Tamam, 480) & תָּם (Tam, 440).
+
+B. The Maranatha Liturgy & The Call of the Bride:
+   • מָרָן (Maran, 290 — Our Lord) and אֲתָא (Atha, 402 — Come!) unite into מָרָן אֲתָא (Maranatha).
+   • Reinforced by אָנָּא (Anna, 52 — O Lord save now! / Hosanna).
+   • Across the companion matrices:
+     - Greek Plaintext Matrix: ΝΑΙ (Nai, 61 — "Yes!") and ΕΓΩ (Egō, 808 — "I AM").
+     - Direct Hebrew Matrix: אִשָּׁה (Ishah, 306 — "The Bride" of Rev 22:17) and חֵן (Chen, 58 — "Grace").
+   • The divine dialogue:
+     Christ: "Yes, I am coming quickly" (Greek: ΝΑΙ, ΕΓΩ)
+     The Bride: "Amen. Come, Lord Jesus!" (Hebrew/Aramaic: אִשָּׁה, מָרָן אֲתָא, אָמֵן).
+
+C. The 46 Chained Prophetic Sentences:
+   Words link into 46 coherent syntactic sentences with exact physical Chebyshev distance <= 1 handoffs:
+   • "פָּתַר רֶמֶז" (Patar Remez, 928) — He interprets the hidden cipher
+   • "נְאֻם מָרָן" (Ne'um Maran, 382) — Oracle of Our Lord
+   • "מוֹפֵת תִּרְפָּא" (Mofet Tirpa, 1201) — Miracle of healing
+   • "מַתָּת תִּרְפָּא" (Mattat Tirpa, 1521) — The gift of healing
+   • "פְּאַת תִּרְפָּא" (Pe'at Tirpa, 1162) — Border of healing
+   • "רָפָא פָתַר" (Rafa Patar, 961) — He heals and decrypts
+   • "רָזַן נָאַם" (Razan Ne'um, 349) — The Sovereign Prince spoke oracle
+   • "רָזַן נָתַן" (Razan Natan, 757) — The Sovereign Prince gave
+   • "אֱמֶת מֵאָז" (Emet Me'az, 489) — Truth from eternity
+   • "אֱמֶת אָמֵן" (Emet Amen, 532) — Truth, Amen!
+   • "זָמָר רֶמֶז" (Zamar Remez, 496) — Song of the cipher
+
+D. The Paschal Lamb & Dual Matrix Coupling (The Colophon Mirror):
+   • The four inner corners of the matrix encode the central Sanctuary.
+   • In the Keystone matrix (3916), the throne reveals the healing and returning Lord (Maran, Tirpa, Rafa).
+   • Combined Invariant: 3916 + 2801 = 6717.
+   • Tri-Seal Invariant: 5057 (3D Cube) + 3916 (Keystone) + 2801 (Colophon) = 11,774.
+
+E. Companion Multi-Layer Matrices:
+   • Greek Plaintext Matrix (2459): ΕΓΩ (808 — I AM), ΝΑΙ (61 — Yes), ΓΗ (11 — Earth), ΑΕΙ (16 — Forever), ΕΤΙ (315 — Still).
+   • Direct Hebrew Matrix: אִשָּׁה (306 — The Bride), חֵן (58 — Grace), נֶפֶשׁ (430 — Soul), נָחָם (98 — Comfort).
+
+F. The Amen Thread (ΝΗΜΑ) & The Matthew 5:18 Conservation Axiom:
+   • Revelation 22:21 is Station 01 of the 75-station reverse journey across the New Testament,
+     culminating at Matthew 5:18 ("Not one iota or keraia shall pass from the law").
+   • Prime 37 Fibonacci Delta:
+     The Eulerian circuit gematria = 4144 = 16 * 7 * 37.
+     The 19th Fibonacci number = F_19 = 4181 = 113 * 37.
+     Fundamental Delta: 4181 - 4144 = 37 (the prime signature of Genesis 1:1 and Jesus 888).
+
+----------------------------------------------------------------------
+6. DYNAMIC TEMPLE SANCTUARY PARTITION
+----------------------------------------------------------------------
+   - Raw Outer Wall Sum:      3794
+   - Raw Inner Sanctuary Sum:  122
+   - Keter Energy Transfer:   620
+   - Consecrated Outer Wall:  3174
+   - Consecrated Inner Throne:742
+   - Conservation Sum:        3916
+
+----------------------------------------------------------------------
+7. MASTER EULERIAN CIRCUIT (10-NODE CLOSED GRAPH VALIDATION)
+----------------------------------------------------------------------
+   - Total Gematria:          4144 (16 * 7 * 37 = 4144)
+   - Node Count:              10
+   - Is Closed Circuit:       true
+     Node 1: נאם / ࠍࠀࠌ (Gematria: 92) [Anti-Diagonal]
+     Node 2: מרנ / ࠌࠓࠍ (Gematria: 290) [Row 3 Straight]
+     Node 3: פתר / ࠐࠕࠓ (Gematria: 680) [Scalene Triangle]
+     Node 4: רמז / ࠓࠌࠆ (Gematria: 248) [Col 1 Straight]
+     Node 5: רפא / ࠓࠐࠀ (Gematria: 281) [Knight's Leap Triangle]
+     Node 6: תרפא / ࠕࠓࠐࠀ (Gematria: 681) [Serpent Base Ribbon]
+     Node 7: נתן / ࠍࠕࠍ (Gematria: 500) [Keystone Triangle]
+     Node 8: מתת / ࠌࠕࠕ (Gematria: 840) [Upper Apex Loop]
+     Node 9: באמת / ࠁࠀࠌࠕ (Gematria: 441) [Chevron Triangle]
+     Node 10: אמן / ࠀࠌࠍ (Gematria: 91) [Triangle to Corner]
+
+----------------------------------------------------------------------
+8. STATISTICAL LEXICON SUMMARY
+----------------------------------------------------------------------
+   - Total Unique Words:      213 unique biblical words cataloged
+   - Total Geometric Rays:    3501 paths scanned
+   - Verified Lexicon Paths:  850 dictionary matches
+   - Full Master Catalog:     Refer to WORDS_FOUND.md for the complete 213-word database.
+
+======================================================================

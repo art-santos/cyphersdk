@@ -1,0 +1,45 @@
+// Prisma Schema for Geometric Matrix SDK Branching Hypothesis Tree & Event Sourcing
+// Target Database: SQLite / LibSQL Offline Embedded Storage
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+/// Persistent record of a single matrix transformation step in DAG G=(V, E).
+model TransformationEventRecord {
+  id                 String                      @id @default(uuid())
+  cipherId           String
+  branchName         String
+  parentEventId      String?
+  stateId            String
+  sequenceNumber     Int
+  scopeType          String
+  transformationName String
+  matrixPayload      String
+  metadata           String
+  createdAt          DateTime                    @default(now())
+
+  parentEvent        TransformationEventRecord?  @relation("TransformationEventHierarchy", fields: [parentEventId], references: [id], onDelete: SetNull)
+  childEvents        TransformationEventRecord[] @relation("TransformationEventHierarchy")
+
+  @@index([cipherId, branchName])
+  @@index([cipherId, sequenceNumber])
+  @@index([parentEventId])
+}
+
+/// Persistent descriptor of a hypothesis branch pointer referencing DAG head events.
+model BranchRecord {
+  id          String   @id @default(uuid())
+  cipherId    String
+  name        String
+  headEventId String?
+  createdAt   DateTime @default(now())
+
+  @@unique([cipherId, name])
+  @@index([cipherId])
+}

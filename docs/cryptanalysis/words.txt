@@ -1,0 +1,844 @@
+================================================================================
+                    WORDS EXTRACTED FROM CODEX SINAITICUS
+                 REVELATION 22:21 LINE 2 (ΜΕΤΑΤΩΝΑΓΙΩΝΑΜΗΝ)
+================================================================================
+
+--------------------------------------------------------------------------------
+PART I: THE CANONICAL 27 WORDS
+--------------------------------------------------------------------------------
+
+[1. The 11 Greek Plaintext Words]
+Found directly in the original 4x4 Greek uncial grid.
+
+  1. ΜΕΤΑ (Meta)
+     Numerical Sequence: [ Μ: 40 + Ε: 5 + Τ: 300 + Α: 1 ] = 346
+     Trajectory:         Row 0 (Left-to-Right →) ((0,0)->(0,1)->(0,2)->(0,3))
+     Meaning:            "With" / "Beyond" / "After" [G3326]
+
+  2. ΤΩΝ (Ton)
+     Numerical Sequence: [ Τ: 300 + Ω: 800 + Ν: 50 ] = 1150
+     Trajectory:         Row 1 (Left-to-Right →) ((1,0)->(1,1)->(1,2))
+     Meaning:            "Of the" (Genitive plural article)
+
+  3. ΑΜΗΝ (Amen)
+     Numerical Sequence: [ Α: 1 + Μ: 40 + Η: 8 + Ν: 50 ] = 99
+     Trajectory:         Row 3 (Left-to-Right →) ((3,0)->(3,1)->(3,2)->(3,3))
+     Meaning:            "Truly" / "So be it" [G281]
+
+  4. ΝΗΜΑ (Nema)
+     Numerical Sequence: [ Ν: 50 + Η: 8 + Μ: 40 + Α: 1 ] = 99
+     Trajectory:         Row 3 (Right-to-Left ←) ((3,3)->(3,2)->(3,1)->(3,0))
+     Meaning:            "Thread" / "Spun Yarn" (Exact palindrome of ΑΜΗΝ) [ML_22200]
+
+  5. ΓΙΩΝ (Gion)
+     Numerical Sequence: [ Γ: 3 + Ι: 10 + Ω: 800 + Ν: 50 ] = 863
+     Trajectory:         Row 2 (Left-to-Right →) ((2,0)->(2,1)->(2,2)->(2,3))
+     Meaning:            "Gihon" (Second River of Eden, Gen 2:13)
+
+  6. ΑΝΩ (Ano)
+     Numerical Sequence: [ Α: 1 + Ν: 50 + Ω: 800 ] = 851
+     Trajectory:         Row 1 (Right-to-Left ←) ((1,3)->(1,2)->(1,1))
+     Meaning:            "Upward" / "Above" (The heavenly realm, Col 3:2) [G507]
+
+  7. ΑΝΙΑ (Ania)
+     Numerical Sequence: [ Α: 1 + Ν: 50 + Ι: 10 + Α: 1 ] = 62
+     Trajectory:         Anti-Diagonal (↙) ((0,3)->(1,2)->(2,1)->(3,0))
+     Meaning:            "Grief" / "Sorrow" / "Anguish" [ML_2916]
+
+  8. ΑΙΝΑ (Aina)
+     Numerical Sequence: [ Α: 1 + Ι: 10 + Ν: 50 + Α: 1 ] = 62
+     Trajectory:         Anti-Diagonal Reverse (↗) ((3,0)->(2,1)->(1,2)->(0,3))
+     Meaning:            "Dreadful / Terrible Things" [ML_858]
+
+  9. ΜΩΩΝ (Mon)
+     Numerical Sequence: [ Μ: 40 + Ω: 800 + Ω: 800 + Ν: 50 ] = 1690
+     Trajectory:         Main Diagonal (↘) ((0,0)->(1,1)->(2,2)->(3,3))
+     Meaning:            "Can it be?" / "Surely not?" (Poetic particle) [ML_21815]
+
+ 10. ΑΓΙΩΝ (Agion)
+     Numerical Sequence: [ Α: 1 + Γ: 3 + Ι: 10 + Ω: 800 + Ν: 50 ] = 864
+     Trajectory:         Row-Wrap (Row 1 ending into Row 2) ((1,3)->(2,0)->(2,1)->(2,2)->(2,3))
+     Meaning:            "Of the Saints" / "Of the Holy Ones" [G40]
+
+ 11. ΙΩΝΑ (Iona)
+     Numerical Sequence: [ Ι: 10 + Ω: 800 + Ν: 50 + Α: 1 ] = 861
+     Trajectory:         Corner Loop (Row 2 into Row 1) ((2,1)->(2,2)->(2,3)->(1,3))
+     Meaning:            "Jonah" (The Prophetic Sign) [G2495]
+
+[2. The 12 Hebrew Directional Words]
+Found via classical Alpha-Omega Atbash and straight lines/diagonals.
+
+  1. מרנ (Maran)
+     Numerical Sequence: [ מ: 40 + ר: 200 + נ: 50 ] = 290
+     Trajectory:         Row 3 (Right-to-Left ←)
+     Meaning:            "Our Lord" (Aramaic Maran, 1 Cor 16:22)
+
+  2. פתר (Patar)
+     Numerical Sequence: [ פ: 80 + ת: 400 + ר: 200 ] = 680
+     Trajectory:         Triangular Ray ((2,1)->(0,1)->(3,2))
+     Meaning:            "To solve" / "To interpret" (root of Pesher)
+
+  3. רמז / ראמז (Remez)
+     Numerical Sequence: [ ר: 200 + א: 1 + מ: 40 + ז: 7 ] = 248
+     Trajectory:         Column 1 Bottom-to-Top (↑)
+     Meaning:            "Hint" / "Hidden cipher" / "Clue" (PaRDeS hermeneutics)
+
+  4. מפת (Mofet)
+     Numerical Sequence: [ מ: 40 + פ: 80 + ת: 400 ] = 520
+     Trajectory:         Transverse Ray ((1,2)->(2,1)->(0,1))
+     Meaning:            "Sign" / "Wonder" / "Miracle" [H4159]
+
+  5. נאם (Ne'um)
+     Numerical Sequence: [ נ: 50 + א: 1 + א: 1 + מ: 40 ] = 92
+     Trajectory:         Main Diagonal (↘)
+     Meaning:            "Oracle" / "Prophetic utterance" [H5002]
+
+  6. פמ (Pum)
+     Numerical Sequence: [ פ: 80 + ם: 600 ] = 680
+     Trajectory:         Row 2 (Right-to-Left ←)
+     Meaning:            "Mouth" (Aramaic Pum, Dan 7:5) [H6433]
+
+  7. מאז (Me'az)
+     Numerical Sequence: [ מ: 40 + א: 1 + ז: 7 ] = 48
+     Trajectory:         Row 1 (Right-to-Left ←)
+     Meaning:            "From of old" / "Since then" (ancient times) [H227]
+
+  8. מאן (Me'en)
+     Numerical Sequence: [ מ: 40 + א: 1 + א: 1 + נ: 50 ] = 92
+     Trajectory:         Main Diagonal Reverse (↖)
+     Meaning:            "To refuse" / "To reject" [H3985]
+
+  9. פאת (Pe'at)
+     Numerical Sequence: [ פ: 80 + א: 1 + ת: 400 ] = 481
+     Trajectory:         Column 2 Bottom-to-Top (↑)
+     Meaning:            "Edge" / "Corner" / "Side" [H6285] (Lev 19:9)
+
+ 10. נזם (Nezem)
+     Numerical Sequence: [ נ: 50 + ז: 7 + ם: 600 ] = 657
+     Trajectory:         Column 3 Top-to-Bottom (↓)
+     Meaning:            "Golden seal ring" / "Ornament" [H5141]
+
+ 11. זמר (Zemer)
+     Numerical Sequence: [ ז: 7 + מ: 40 + א: 1 + ר: 200 ] = 248
+     Trajectory:         Column 1 Top-to-Bottom (↓)
+     Meaning:            "Song" / "To prune" (Inverted reading of Remez) [H2158]
+
+ 12. נתז (Nitaz)
+     Numerical Sequence: [ נ: 50 + ת: 400 + ז: 7 ] = 457
+     Trajectory:         Row 0 (Left-to-Right →)
+     Meaning:            "Sprinkled" / "Splattered" [H5425] (Lev 6:20)
+
+[3. The 4 Hebrew Snake Path Words]
+Found via continuous Boustrophedon serpent ribbon traversing the central column core.
+
+  1. תת (Tet)
+     Numerical Sequence: [ ת: 400 + ת: 400 ] = 800
+     Trajectory:         Apex Terminal Loop (0,1)
+     Meaning:            "To give" / "Gives" (Infinitive construct of Natan)
+
+  2. תרפא (Tirpa)
+     Numerical Sequence: [ ת: 400 + ר: 200 + פ: 80 + א: 1 ] = 681
+     Trajectory:         Serpent Base U-Turn (Col 1 to Col 2)
+     Meaning:            "Healing" / "Will heal" (Rev 22:2, Terufah)
+
+  3. מתת (Mattat)
+     Numerical Sequence: [ מ: 40 + ת: 400 + ת: 400 ] = 840
+     Trajectory:         Serpent Upper Loop
+     Meaning:            "Gift" / "Reward of God" [H4991] (Eccl 3:13)
+
+  4. תת (Tav-Tav)
+     Numerical Sequence: [ ת: 400 + ת: 400 ] = 800
+     Trajectory:         Double Cell Reflector (0,1)
+     Meaning:            "Double Seal" / "Mark" (Paleo-Hebrew mark of truth, Ezek 9:4)
+
+--------------------------------------------------------------------------------
+PART II: WORDS FOUND USING THE ATBASH METHOD
+--------------------------------------------------------------------------------
+
+[Hebrew Words - 4-Letter]
+  1. מַמְרֵא (Mamre)
+     Numerical Sequence: [ מ: 40 + מ: 40 + ר: 200 + א: 1 ] = 281
+     Trajectory:         Boustrophedon Column Serpent ((2,0)->(3,0)->(3,1)->(2,1))
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H4471] Mamre ("vigor / strength"), oak grove of Abraham
+
+  2. מֹאזֵן (Mozen)
+     Numerical Sequence: [ מ: 40 + א: 1 + ז: 7 + נ: 50 ] = 98
+     Trajectory:         Boustrophedon Row Serpent Reverse ((1,1)->(1,2)->(1,3)->(0,3))
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H3976] Balances, pair of scales of judgment
+
+[Hebrew Words - 3-Letter]
+  3. מָאַר (Ma'ar)
+     Numerical Sequence: [ מ: 40 + א: 1 + ר: 200 ] = 241
+     Trajectory:         Column 1 Top-to-Bottom (↓) ((1,1)->(2,1)->(3,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H3992] To be bitter, to prick, to pain, fester
+
+  4. רָאַם / רְאֵם (Ra'am / Re'em)
+     Numerical Sequence: [ ר: 200 + א: 1 + מ: 40 ] = 241
+     Trajectory:         Column 1 Bottom-to-Top (↑) ((3,1)->(2,1)->(1,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H7213] To rise, be exalted; [H7214] wild bull of strength
+
+  5. אֹפֶן (Ofen)
+     Numerical Sequence: [ א: 1 + פ: 80 + נ: 50 ] = 131
+     Trajectory:         Column 2 Top-to-Bottom (↓) ((0,2)->(1,2)->(2,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H655] A turn, cycle, appointed wheel, season
+
+  6. נֶזֶם (Nezem)
+     Numerical Sequence: [ נ: 50 + ז: 7 + ם: 600 ] = 657
+     Trajectory:         Column 3 Top-to-Bottom (↓) ((0,3)->(1,3)->(2,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H5141] Golden seal ring, holy earring/ornament
+
+  7. נָאַף (Na'af)
+     Numerical Sequence: [ נ: 50 + א: 1 + ף: 800 ] = 851
+     Trajectory:         Offset Main Diagonal (↖) ((3,2)->(2,1)->(1,0))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H5003] To commit adultery; apostasy, unfaithfulness
+
+  8. תָּמַם (Tamam)
+     Numerical Sequence: [ ת: 400 + מ: 40 + מ: 40 ] = 480
+     Trajectory:         Offset Anti-Diagonal (↙) ((0,2)->(1,1)->(2,0))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H8552] To be complete, finished, upright, sound
+
+  9. מֶמֶר (Memer)
+     Numerical Sequence: [ מ: 40 + מ: 40 + ר: 200 ] = 280
+     Trajectory:         Boustrophedon Column Serpent ((2,0)->(3,0)->(3,1))
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H4470] Sorrow, bitterness, grief
+
+ 10. מָרָא (Mara)
+     Numerical Sequence: [ מ: 40 + ר: 200 + א: 1 ] = 241
+     Trajectory:         Boustrophedon Column Serpent ((3,0)->(3,1)->(2,1))
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H4754] To rebel; [H4755] bitter, symbolic name of Naomi
+
+ 11. אֲרָם (Aram)
+     Numerical Sequence: [ א: 1 + ר: 200 + מ: 40 ] = 241
+     Trajectory:         Boustrophedon Column Serpent Reverse ((2,1)->(3,1)->(3,0))
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H758] The highland; Aram, Syria
+
+ 12. רָמַם (Ramam)
+     Numerical Sequence: [ ר: 200 + מ: 40 + מ: 40 ] = 280
+     Trajectory:         Boustrophedon Column Serpent Reverse ((3,1)->(3,0)->(2,0))
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H7426] To rise, be lifted up, exalted
+
+ 13. אָזַן / אֹזֶן (Azan / Ozen)
+     Numerical Sequence: [ א: 1 + ז: 7 + נ: 50 ] = 58
+     Trajectory:         Perimeter Clockwise ((1,1)->(1,2)->(1,3))
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H238] To weigh, balance, give ear; [H241] the ear
+
+ 14. אָרֹן (Aron)
+     Numerical Sequence: [ א: 1 + ר: 200 + נ: 50 ] = 251
+     Trajectory:         Perimeter Counter-Clockwise ((2,1)->(3,1)->(3,2))
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H727] The Holy Ark of the Covenant, chest
+
+ 15. נֶפֶת (Nefet)
+     Numerical Sequence: [ נ: 50 + ף: 800 + ת: 400 ] = 1250
+     Trajectory:         Perimeter Clockwise ((3,2)->(3,3)->(2,3))
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H5316] Height; honeycomb, virgin honey
+
+ 16. פִּתֹם (Pithom)
+     Numerical Sequence: [ ף: 800 + ת: 400 + מ: 40 ] = 1240
+     Trajectory:         Perimeter Clockwise ((0,0)->(0,1)->(0,2))
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H6619] City of treasure, storehouse in Egypt
+
+ 17. אָנַן (Anan)
+     Numerical Sequence: [ א: 1 + נ: 50 + נ: 50 ] = 101
+     Trajectory:         ELS Skip Sequence +5 ((1,1)->(2,2)->(3,3))
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [H596] To mourn, lament, complain
+
+ 18. נָמֵר (Namer)
+     Numerical Sequence: [ נ: 50 + מ: 40 + ר: 200 ] = 290
+     Trajectory:         ELS Skip Sequence +7
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [H5246] Leopard, spotted beast of Daniel
+
+ 19. פָּאַר (Pa'ar)
+     Numerical Sequence: [ ף: 800 + א: 1 + ר: 200 ] = 1001
+     Trajectory:         ELS Skip Sequence +3
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [H6286] To glorify, embellish; [H6287] headdress of glory
+
+ 20. זָמַן (Zaman)
+     Numerical Sequence: [ ז: 7 + ם: 600 + נ: 50 ] = 657
+     Trajectory:         Perimeter Counter-Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H2163] To fix, designate an appointed time
+
+ 21. תָּמָר (Tamar)
+     Numerical Sequence: [ ת: 400 + ם: 600 + ר: 200 ] = 1200
+     Trajectory:         Diamond Rhombus B ((0,2)->(2,3)->(3,1))
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [H8558] Palm tree, upright column
+
+ 22. פָּרַם (Param)
+     Numerical Sequence: [ ף: 800 + ר: 200 + ם: 600 ] = 1600
+     Trajectory:         Diamond Rhombus B Reverse
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [H6533] To rend, tear garments/veil in judgment
+
+ 23. רֶמֶת (Remet)
+     Numerical Sequence: [ ר: 200 + ם: 600 + ת: 400 ] = 1200
+     Trajectory:         Diamond Rhombus B Reverse
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [H7432] Lofty height, sanctuary elevation
+
+[Aramaic Words - 4-Letter]
+  1. מֹאזֵן (Mozen)
+     Numerical Sequence: [ מ: 40 + א: 1 + ז: 7 + נ: 50 ] = 98
+     Trajectory:         Boustrophedon Row Serpent Reverse
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H3977] (Aramaic) The scales of divine judgment (Dan 5:27)
+
+[Aramaic Words - 3-Letter]
+  2. זְמָא (Zema)
+     Numerical Sequence: [ ז: 7 + מ: 40 + א: 1 ] = 48
+     Trajectory:         Column 1 Top-to-Bottom (↓) ((0,1)->(1,1)->(2,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_G00504] Blood-price, guilt-penalty
+
+  3. מָאר (Mar)
+     Numerical Sequence: [ מ: 40 + א: 1 + ר: 200 ] = 241
+     Trajectory:         Column 1 Top-to-Bottom (↓) ((1,1)->(2,1)->(3,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_M00060] Lord, sovereign master
+
+  4. מָרֵא (Mare)
+     Numerical Sequence: [ מ: 40 + ר: 200 + א: 1 ] = 241
+     Trajectory:         Boustrophedon Column Serpent ((3,0)->(3,1)->(2,1))
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H4756] (Aramaic) Lord of Heaven, ruler (Dan 2:47)
+
+  5. זֵתָא (Zeta)
+     Numerical Sequence: [ ז: 7 + ת: 400 + א: 1 ] = 408
+     Trajectory:         Offset Main Diagonal
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_G00740] Olive tree, sacred oil
+
+  6. אֲרָם (Aram)
+     Numerical Sequence: [ א: 1 + ר: 200 + מ: 40 ] = 241
+     Trajectory:         Boustrophedon Column Serpent Reverse
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [JAS_A03164] Aram, the ancient northern region
+
+  7. אֲזַן (Azan)
+     Numerical Sequence: [ א: 1 + ז: 7 + נ: 50 ] = 58
+     Trajectory:         Perimeter Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_A00981] To kindle, burn brightly (Isa 33:4)
+
+  8. אָרֹן (Aron)
+     Numerical Sequence: [ א: 1 + ר: 200 + נ: 50 ] = 251
+     Trajectory:         Perimeter Counter-Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_A03190] The Ark of the Covenant, sanctuary chest
+
+  9. אָפָא (Afa)
+     Numerical Sequence: [ א: 1 + פ: 80 + א: 1 ] = 82
+     Trajectory:         Diamond A
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [JAS_A02600] Wild creature, fierce beast
+
+ 10. אָנַן (Anan)
+     Numerical Sequence: [ א: 1 + נ: 50 + נ: 50 ] = 101
+     Trajectory:         ELS Skip Sequence +5
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [JAS_A02253] To grieve, mourn deeply (Targ. Koh. 7:4)
+
+ 11. נְמַר (Nemar)
+     Numerical Sequence: [ נ: 50 + מ: 40 + ר: 200 ] = 290
+     Trajectory:         ELS Skip Sequence +7
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [H5245] (Aramaic) The winged leopard beast (Dan 7:6)
+
+ 12. אָפֵז (Afez)
+     Numerical Sequence: [ א: 1 + ף: 800 + ז: 7 ] = 808
+     Trajectory:         ELS Skip Sequence +3
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [JAS_A02651] To dance, leap with joy and praise
+
+ 13. זְמָן (Zeman)
+     Numerical Sequence: [ ז: 7 + ם: 600 + נ: 50 ] = 657
+     Trajectory:         Perimeter Counter-Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H2166] (Aramaic) The appointed prophetic time (Dan 7:25)
+
+--------------------------------------------------------------------------------
+PART III: WORDS FOUND BY DIRECT TRANSCRIPTION (WITHOUT ATBASH)
+--------------------------------------------------------------------------------
+
+[Hebrew Words - 4-Letter]
+  1. פָּנִין (Panin)
+     Numerical Sequence: [ ף: 800 + נ: 50 + י: 10 + נ: 50 ] = 910
+     Trajectory:         Boustrophedon Column Snake ((1,1)->(2,1)->(2,2)->(3,2))
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H6443] Pearls, rubies, precious gems (Lam 4:7)
+
+  2. אַשְׁמָן (Ashman)
+     Numerical Sequence: [ א: 1 + ש: 300 + מ: 40 + נ: 50 ] = 391
+     Trajectory:         ELS Skip Sequence +5
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [H820] Fertile fat field, desolate rich places (Isa 59:10)
+
+[Hebrew Words - 3-Letter]
+  3. אִשָּׁה / אֶשָּׁה (Asha)
+     Numerical Sequence: [ א: 1 + ש: 300 + ה: 5 ] = 306
+     Trajectory:         Row 0 (Left-to-Right →) ((0,0)->(0,1)->(0,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H802] Woman, wife, female; [H800] fire-offering
+
+  4. שֹׁהַם (Shoham)
+     Numerical Sequence: [ ש: 300 + ה: 5 + מ: 40 ] = 345
+     Trajectory:         Row 0 (Left-to-Right →) ((0,1)->(0,2)->(0,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H7718] Onyx, precious jewel of the high priest's breastplate
+
+  5. אָנַף (Anaf)
+     Numerical Sequence: [ א: 1 + נ: 50 + ף: 800 ] = 851
+     Trajectory:         Row 1 (Left-to-Right →) ((1,0)->(1,1)->(1,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H599] To breathe hard, be enraged
+
+  6. נֶפֶשׁ / נָפַשׁ (Nephesh)
+     Numerical Sequence: [ נ: 50 + ף: 800 + ש: 300 ] = 1150
+     Trajectory:         Row 1 (Left-to-Right →) ((1,1)->(1,2)->(1,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H5315] Soul, living creature, breath of life; [H5314] to be refreshed
+
+  7. שָׁפָן (Shafan)
+     Numerical Sequence: [ ש: 300 + ף: 800 + נ: 50 ] = 1150
+     Trajectory:         Row 1 (Right-to-Left ←) ((1,3)->(1,2)->(1,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H8227] Cony, hidden rock-badger; [H8226] to conceal treasures
+
+  8. נָחַם / נַחַם (Nacham)
+     Numerical Sequence: [ נ: 50 + ח: 8 + מ: 40 ] = 98
+     Trajectory:         Row 3 (Left-to-Right →) ((3,0)->(3,1)->(3,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H5162] To sigh, breathe strongly, comfort, console; [H5163] consolation
+
+  9. אָנַן (Anan)
+     Numerical Sequence: [ א: 1 + נ: 50 + נ: 50 ] = 101
+     Trajectory:         Column 0 Top-to-Bottom (↓) ((1,0)->(2,0)->(3,0))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H596] To mourn, lament, complain
+
+ 10. נָפַח (Nafach)
+     Numerical Sequence: [ נ: 50 + ף: 800 + ח: 8 ] = 858
+     Trajectory:         Column 1 Top-to-Bottom (↓) ((1,1)->(2,1)->(3,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H5301] To blow upon, puff, breathe fire, kindle coals
+
+ 11. חֹפֶן (Chofen)
+     Numerical Sequence: [ ח: 8 + ף: 800 + נ: 50 ] = 858
+     Trajectory:         Column 1 Bottom-to-Top (↑) ((3,1)->(2,1)->(1,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H2651] Fist, hollow of the two hands (Lev 16:12)
+
+ 12. יָפָה / יָפֶה (Yafeh)
+     Numerical Sequence: [ י: 10 + ף: 800 + ה: 5 ] = 815
+     Trajectory:         Column 2 Bottom-to-Top (↑) ((2,2)->(1,2)->(0,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H3302] To be bright, beautiful; [H3303] fair, comely
+
+ 13. שָׂגָא (Saga)
+     Numerical Sequence: [ ש: 300 + ג: 3 + א: 1 ] = 304
+     Trajectory:         Column 3 Top-to-Bottom (↓) ((1,3)->(2,3)->(3,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H7679] To grow, increase, magnify, enlarge
+
+ 14. גֶּשֶׁם / גָּשַׁם (Geshem)
+     Numerical Sequence: [ ג: 3 + ש: 300 + מ: 40 ] = 343
+     Trajectory:         Column 3 Bottom-to-Top (↑) ((2,3)->(1,3)->(0,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H1652] To shower violently; [H1653] rain downpour
+
+ 15. אֲנִי (Ani)
+     Numerical Sequence: [ א: 1 + נ: 50 + י: 10 ] = 61
+     Trajectory:         Main Diagonal (↘) ((0,0)->(1,1)->(2,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H589] "I", myself (Divine declaration: Ani YHWH)
+
+ 16. אַיִן (Ayin)
+     Numerical Sequence: [ א: 1 + י: 10 + נ: 50 ] = 61
+     Trajectory:         Main Diagonal Reverse (↖) ((3,3)->(2,2)->(1,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H369] Non-being, nothingness, whence?
+
+ 17. שִׂיחַ (Siach)
+     Numerical Sequence: [ ש: 300 + י: 10 + ח: 8 ] = 318
+     Trajectory:         Offset Anti-Diagonal (↙) ((1,3)->(2,2)->(3,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H7878] To ponder, meditate, speak, sing, utter
+
+ 18. חִישׁ (Chish)
+     Numerical Sequence: [ ח: 8 + י: 10 + ש: 300 ] = 318
+     Trajectory:         Offset Anti-Diagonal (↗) ((3,1)->(2,2)->(1,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H2439] To hurry, hasten quickly
+
+ 19. נָשָׁה (Nashah)
+     Numerical Sequence: [ נ: 50 + ש: 300 + ה: 5 ] = 355
+     Trajectory:         Boustrophedon Row Serpent
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H5382] To forget, forgive; [H5383] to lend
+
+ 20. אָמִי (Ami)
+     Numerical Sequence: [ א: 1 + מ: 40 + י: 10 ] = 51
+     Trajectory:         Spiral Inward
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H532] Ami, servant of Solomon (faithful one)
+
+ 21. חָנַן (Chanan)
+     Numerical Sequence: [ ח: 8 + נ: 50 + נ: 50 ] = 108
+     Trajectory:         Boustrophedon Column Serpent
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H2603] To bestow grace, favor, mercy
+
+ 22. שַׁמָּה (Shammah)
+     Numerical Sequence: [ ש: 300 + מ: 40 + ה: 5 ] = 345
+     Trajectory:         Perimeter Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H8047] Waste, astonishment, desolation
+
+ 23. פֶּחָם (Pecham)
+     Numerical Sequence: [ ף: 800 + ח: 8 + מ: 40 ] = 848
+     Trajectory:         Boustrophedon Column Serpent Reverse
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H6352] Burning charcoal, live coal
+
+ 24. אֹפֶן (Ofen)
+     Numerical Sequence: [ א: 1 + ף: 800 + נ: 50 ] = 851
+     Trajectory:         ELS Skip Sequence +5
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [H655] A turn, cycle, wheel, right season
+
+ 25. נִין (Nin)
+     Numerical Sequence: [ נ: 50 + י: 10 + נ: 50 ] = 110
+     Trajectory:         Spiral Inward
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H5209] Offspring, son, posterity
+
+ 26. מֵאָה (Me'ah)
+     Numerical Sequence: [ מ: 40 + א: 1 + ה: 5 ] = 46
+     Trajectory:         Perimeter Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H3967] One hundred, the fold of blessing
+
+ 27. נָאָה (Na'ah)
+     Numerical Sequence: [ נ: 50 + א: 1 + ה: 5 ] = 56
+     Trajectory:         Perimeter Counter-Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H4998] To be comely, fair home, habitation
+
+ 28. מַשָּׂא (Massa)
+     Numerical Sequence: [ מ: 40 + ש: 300 + א: 1 ] = 341
+     Trajectory:         Spiral Inward
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H4853] Prophetic burden, oracle of God
+
+ 29. נָחָה (Nachah)
+     Numerical Sequence: [ נ: 50 + ח: 8 + ה: 5 ] = 63
+     Trajectory:         Spiral Perimeter
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H5148] To guide, lead, shepherd gently
+
+ 30. נָשַׁף (Nashaf)
+     Numerical Sequence: [ נ: 50 + ש: 300 + ף: 800 ] = 1150
+     Trajectory:         Diamond A
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [H5398] To blow gently, breath of twilight
+
+ 31. אָשָׁם (Asham)
+     Numerical Sequence: [ א: 1 + ש: 300 + מ: 40 ] = 341
+     Trajectory:         ELS Skip Sequence +7
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [H817] Guilt-offering, restitution
+
+ 32. שֶׁמֶן (Shemen)
+     Numerical Sequence: [ ש: 300 + מ: 40 + נ: 50 ] = 390
+     Trajectory:         Boustrophedon Row Serpent Reverse
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H8081] Olive oil, sacred anointing oil
+
+ 33. נָאַף (Na'af)
+     Numerical Sequence: [ נ: 50 + א: 1 + ף: 800 ] = 851
+     Trajectory:         ELS Skip Sequence +3
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [H5003] To commit adultery, apostasy
+
+ 34. יָשָׁן (Yashan)
+     Numerical Sequence: [ י: 10 + ש: 300 + נ: 50 ] = 360
+     Trajectory:         Spiral Concentric
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H3465] Old, of ancient vintage
+
+ 35. שָׂנֵא (Sane)
+     Numerical Sequence: [ ש: 300 + נ: 50 + א: 1 ] = 351
+     Trajectory:         Diamond B
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [H8130] To hate, reject evil
+
+ 36. אָנַח (Anach)
+     Numerical Sequence: [ א: 1 + נ: 50 + ח: 8 ] = 59
+     Trajectory:         Boustrophedon Column Serpent
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H584] To sigh, groan in prayer
+
+ 37. מָשַׁשׁ (Mashash)
+     Numerical Sequence: [ מ: 40 + ש: 300 + ש: 300 ] = 640
+     Trajectory:         Perimeter Inward
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H4959] To feel, search out, palpate
+
+[Aramaic Words - 4-Letter]
+  1. גּוֹפֶן / גיפן (Gofan)
+     Numerical Sequence: [ ג: 3 + י: 10 + ף: 800 + נ: 50 ] = 863
+     Trajectory:         Row 2 (Right-to-Left ←) ((2,3)->(2,2)->(2,1)->(2,0))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_C00794] (see גּוֹפֶן) The grape-vine; the cotton-tree
+
+  2. אָנְיָא (Onya)
+     Numerical Sequence: [ א: 1 + נ: 50 + י: 10 + א: 1 ] = 62
+     Trajectory:         Main Diagonal (↘) ((0,0)->(1,1)->(2,2)->(3,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_A02218] (see אוֹנְיָא) Vessel, ship, craft
+
+  3. אִינָא (Ina)
+     Numerical Sequence: [ א: 1 + י: 10 + נ: 50 + א: 1 ] = 62
+     Trajectory:         Main Diagonal Reverse (↖) ((3,3)->(2,2)->(1,1)->(0,0))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_A01366] "He who", that which (Targ. Prov 11:26)
+
+  4. חַנָּנָא (Chanana)
+     Numerical Sequence: [ ח: 8 + נ: 50 + נ: 50 + א: 1 ] = 109
+     Trajectory:         Boustrophedon Column Serpent
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [JAS_H01314] The Gracious One (divine title)
+
+  5. גְּשָׁמָה (Geshama)
+     Numerical Sequence: [ ג: 3 + ש: 300 + מ: 40 + ה: 5 ] = 348
+     Trajectory:         Perimeter Counter-Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_C01418] Door-frame, portal, sanctuary threshold
+
+[Aramaic Words - 3-Letter]
+  6. אִשָּׁה (Isha)
+     Numerical Sequence: [ א: 1 + ש: 300 + ה: 5 ] = 306
+     Trajectory:         Row 0 (Left-to-Right →) ((0,0)->(0,1)->(0,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_A03265] Woman, wife
+
+  7. אֲנַף (Anaf)
+     Numerical Sequence: [ א: 1 + נ: 50 + ף: 800 ] = 851
+     Trajectory:         Row 1 (Left-to-Right →) ((1,0)->(1,1)->(1,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H600] (Aramaic) The face, presence, countenance (Dan 2:46)
+
+  8. גֵּיף (Geyf)
+     Numerical Sequence: [ ג: 3 + י: 10 + ף: 800 ] = 813
+     Trajectory:         Row 2 (Right-to-Left ←) ((2,3)->(2,2)->(2,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_C00787] Side, shore, river-bank
+
+  9. חֲמָא / חֵמָא (Chama)
+     Numerical Sequence: [ ח: 8 + מ: 40 + א: 1 ] = 49
+     Trajectory:         Row 3 (Left-to-Right →) ((3,1)->(3,2)->(3,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H2528] (Aramaic) Holy rage, anger; [JAS_H01139] to see, behold
+
+ 10. אָנַן (Anan)
+     Numerical Sequence: [ א: 1 + נ: 50 + נ: 50 ] = 101
+     Trajectory:         Column 0 Top-to-Bottom (↓) ((1,0)->(2,0)->(3,0))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_A02253] To be grieved, to mourn (Targ. Koh 7:4)
+
+ 11. חָפַן (Chafan)
+     Numerical Sequence: [ ח: 8 + ף: 800 + נ: 50 ] = 858
+     Trajectory:         Column 1 Bottom-to-Top (↑) ((3,1)->(2,1)->(1,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_H01458] Hollow of the bent fingers, handful
+
+ 12. יָפֶה (Yafeh)
+     Numerical Sequence: [ י: 10 + ף: 800 + ה: 5 ] = 815
+     Trajectory:         Column 2 Bottom-to-Top (↑) ((2,2)->(1,2)->(0,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_J00500] Beautiful, well-joined, pleasant
+
+ 13. שְׂגָא (Sega)
+     Numerical Sequence: [ ש: 300 + ג: 3 + א: 1 ] = 304
+     Trajectory:         Column 3 Top-to-Bottom (↓) ((1,3)->(2,3)->(3,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H7680] (Aramaic) To increase, multiply, grow great
+
+ 14. אֲגַשׁ (Agash)
+     Numerical Sequence: [ א: 1 + ג: 3 + ש: 300 ] = 304
+     Trajectory:         Column 3 Bottom-to-Top (↑) ((3,3)->(2,3)->(1,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_A00366] Clod of earth, solid substance
+
+ 15. גֶּשֶׁם (Geshem)
+     Numerical Sequence: [ ג: 3 + ש: 300 + מ: 40 ] = 343
+     Trajectory:         Column 3 Bottom-to-Top (↑) ((2,3)->(1,3)->(0,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [H1655] (Aramaic) The physical body, embodiment (Dan 3:27)
+
+ 16. אֲנִי (Ani)
+     Numerical Sequence: [ א: 1 + נ: 50 + י: 10 ] = 61
+     Trajectory:         Main Diagonal (↘) ((0,0)->(1,1)->(2,2))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_A02217] "I", myself (Targumic first-person)
+
+ 17. אָיַן / אֵין (Ayin / En)
+     Numerical Sequence: [ א: 1 + י: 10 + נ: 50 ] = 61
+     Trajectory:         Main Diagonal Reverse (↖) ((3,3)->(2,2)->(1,1))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_A01363] Nothing, negation; [JAS_A01360] to investigate
+
+ 18. יְנָא (Yena)
+     Numerical Sequence: [ י: 10 + נ: 50 + א: 1 ] = 61
+     Trajectory:         Main Diagonal Reverse ((2,2)->(1,1)->(0,0))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_J00425] To treat with overbearing power
+
+ 19. הַנָּן (Hanan)
+     Numerical Sequence: [ ה: 5 + נ: 50 + נ: 50 ] = 105
+     Trajectory:         Offset Anti-Diagonal (↙) ((0,2)->(1,1)->(2,0))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_E00687] Behold, he who is present
+
+ 20. חִישׁ (Chish)
+     Numerical Sequence: [ ח: 8 + י: 10 + ש: 300 ] = 318
+     Trajectory:         Offset Anti-Diagonal (↗) ((3,1)->(2,2)->(1,3))
+     Algorithm:          [Straight Ray]
+     Meaning:            [JAS_H00890] To feel, perceive; to hurry
+
+ 21. יַמָּא (Yama)
+     Numerical Sequence: [ י: 10 + מ: 40 + א: 1 ] = 51
+     Trajectory:         Boustrophedon Column Serpent
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [JAS_J00404] The sea, the great water reservoir (Targ. Gen 9:2)
+
+ 22. גַּאַם (Ga'am)
+     Numerical Sequence: [ ג: 3 + א: 1 + מ: 40 ] = 44
+     Trajectory:         Diamond A
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [JAS_C00026] Together, united
+
+ 23. אֲמִי (Ami)
+     Numerical Sequence: [ א: 1 + מ: 40 + י: 10 ] = 51
+     Trajectory:         Spiral Inward
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_A02017] Mother (tender address)
+
+ 24. חֲנַן (Chanan)
+     Numerical Sequence: [ ח: 8 + נ: 50 + נ: 50 ] = 108
+     Trajectory:         Boustrophedon Column Serpent
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [H2604] (Aramaic) To show divine favor, bestow grace
+
+ 25. יָגָא (Yaga)
+     Numerical Sequence: [ י: 10 + ג: 3 + א: 1 ] = 14
+     Trajectory:         Perimeter Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_J00076] Robe, cloak of honor
+
+ 26. חֲמִי (Chami)
+     Numerical Sequence: [ ח: 8 + מ: 40 + י: 10 ] = 58
+     Trajectory:         Perimeter Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_H01172] To watch, guard, observe
+
+ 27. מְאָה (Me'a)
+     Numerical Sequence: [ מ: 40 + א: 1 + ה: 5 ] = 46
+     Trajectory:         Perimeter Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [H3969] (Aramaic) A hundred, fullness (Dan 6:1)
+
+ 28. אַשֵּׁי (Ashey)
+     Numerical Sequence: [ א: 1 + ש: 300 + י: 10 ] = 311
+     Trajectory:         ELS Skip Sequence +5
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [JAS_A03283] Foundation leader, academic president
+
+ 29. גְּמַשׁ (Gemash)
+     Numerical Sequence: [ ג: 3 + מ: 40 + ש: 300 ] = 343
+     Trajectory:         Diamond A Reverse
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [JAS_C01071] To contract, bend together
+
+ 30. יְחָא (Yecha)
+     Numerical Sequence: [ י: 10 + ח: 8 + א: 1 ] = 19
+     Trajectory:         Spiral Inward
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_J00267] To live, hasten to life
+
+ 31. אֲהָן (Ahan)
+     Numerical Sequence: [ א: 1 + ה: 5 + נ: 50 ] = 56
+     Trajectory:         Perimeter Counter-Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_A00510] That one, this very person
+
+ 32. אָשַׁם (Asham)
+     Numerical Sequence: [ א: 1 + ש: 300 + מ: 40 ] = 341
+     Trajectory:         ELS Skip Sequence +7
+     Algorithm:          [Equidistant Skip]
+     Meaning:            [JAS_A03322] Desolation; [JAS_A03323] guilt-offering
+
+ 33. אֵגֶה (Egeh)
+     Numerical Sequence: [ א: 1 + ג: 3 + ה: 5 ] = 9
+     Trajectory:         Perimeter Inward
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_A00254] Thorn-bush, protective hedge
+
+ 34. יָשַׁן (Yashan)
+     Numerical Sequence: [ י: 10 + ש: 300 + נ: 50 ] = 360
+     Trajectory:         Spiral Concentric
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_J00698] To be established, strong, ancient
+
+ 35. שְׂנֵא / שְׁנָא (Sena / Shena)
+     Numerical Sequence: [ ש: 300 + נ: 50 + א: 1 ] = 351
+     Trajectory:         Diamond B
+     Algorithm:          [Diamond Symmetry]
+     Meaning:            [H8131] (Aramaic) To hate; [H8133] (Aramaic) to be changed, altered (Dan 3:19)
+
+ 36. הֶשֵּׂג (Hesseg)
+     Numerical Sequence: [ ה: 5 + ש: 300 + ג: 3 ] = 308
+     Trajectory:         Boustrophedon Row Serpent
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [JAS_E00913] Attainment, reaching, ability
+
+ 37. חִנָּא / חֵנָא (China / Chena)
+     Numerical Sequence: [ ח: 8 + נ: 50 + א: 1 ] = 59
+     Trajectory:         Perimeter Clockwise
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_H01250] Grace, beauty; [JAS_H01251] bosom, loving embrace
+
+ 38. אָנַח (Anach)
+     Numerical Sequence: [ א: 1 + נ: 50 + ח: 8 ] = 59
+     Trajectory:         Boustrophedon Column Serpent
+     Algorithm:          [Boustrophedon Ribbon]
+     Meaning:            [JAS_A02152] To groan in repentance, sigh deeply
+
+ 39. חֵגֶה (Chegeh)
+     Numerical Sequence: [ ח: 8 + ג: 3 + ה: 5 ] = 16
+     Trajectory:         Perimeter CW
+     Algorithm:          [Spiral Perimeter]
+     Meaning:            [JAS_H00136] Meditation, holy murmur, thought
+
+================================================================================
+                                END OF DOCUMENT
+================================================================================

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <filter id="glow-keystone" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glow-gold" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="keystone-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#4C1D95" />
+    </linearGradient>
+    <linearGradient id="amber-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="blue-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B0F19" />
+  <g class="header-group">
+    <text x="400" y="52" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC" letter-spacing="1.5">REVELATION 22:21 - 4x4 KEYSTONE MATRIX SEAL</text>
+    <text x="400" y="82" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Line 2 Hebrew Matrix | Keystone Tav (0, 2) [400] | Invariant Sum = 3916</text>
+  </g>
+  <g class="matrix-cells">
+    <g class="cell cell-0-0 outer-wall" id="cell-0-0" data-cell="0-0">
+      <rect class="cell-box" data-cell="0-0" x="146" y="150" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="156" y="168" font-family="monospace" font-size="11" fill="#64748B">(0,0)</text>
+      <text class="cell-character" x="203.5" y="215.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">ף</text>
+      <text class="cell-value" x="203.5" y="245.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">800</text>
+    </g>
+    <g class="cell cell-0-1 outer-wall" id="cell-0-1" data-cell="0-1">
+      <rect class="cell-box" data-cell="0-1" x="277" y="150" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="287" y="168" font-family="monospace" font-size="11" fill="#64748B">(0,1)</text>
+      <text class="cell-character" x="334.5" y="215.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">ז</text>
+      <text class="cell-value" x="334.5" y="245.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">7</text>
+    </g>
+    <g class="cell cell-0-2 keystone outer-wall" id="cell-0-2" data-cell="0-2" data-keystone="true">
+      <rect class="cell-box" data-cell="0-2" x="408" y="150" width="115" height="115" rx="12" fill="#2E1065" stroke="#F59E0B" stroke-width="3.5" filter="url(#glow-keystone)" />
+      <text x="418" y="168" font-family="monospace" font-size="11" fill="#64748B">(0,2)</text>
+      <g class="keystone-cross-mark" title="Paleo-Hebrew Tau / Sign of the Cross">
+        <path d="M 495 166 L 515 166 M 505 156 L 505 176" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" />
+        <text x="505" y="184" text-anchor="middle" font-family="monospace" font-size="9" font-weight="bold" fill="#FBBF24">+</text>
+      </g>
+      <text class="cell-character" x="465.5" y="215.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#FFD700">ת</text>
+      <text class="cell-value" x="465.5" y="245.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#F59E0B">400</text>
+    </g>
+    <g class="cell cell-0-3 outer-wall" id="cell-0-3" data-cell="0-3">
+      <rect class="cell-box" data-cell="0-3" x="539" y="150" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="549" y="168" font-family="monospace" font-size="11" fill="#64748B">(0,3)</text>
+      <text class="cell-character" x="596.5" y="215.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">נ</text>
+      <text class="cell-value" x="596.5" y="245.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">50</text>
+    </g>
+    <g class="cell cell-1-0 outer-wall" id="cell-1-0" data-cell="1-0">
+      <rect class="cell-box" data-cell="1-0" x="146" y="281" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="156" y="299" font-family="monospace" font-size="11" fill="#64748B">(1,0)</text>
+      <text class="cell-character" x="203.5" y="346.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">ף</text>
+      <text class="cell-value" x="203.5" y="376.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">800</text>
+    </g>
+    <g class="cell cell-1-1 inner-sanctuary" id="cell-1-1" data-cell="1-1">
+      <rect class="cell-box" data-cell="1-1" x="277" y="281" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="287" y="299" font-family="monospace" font-size="11" fill="#64748B">(1,1)</text>
+      <text class="cell-character" x="334.5" y="346.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">מ</text>
+      <text class="cell-value" x="334.5" y="376.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">40</text>
+    </g>
+    <g class="cell cell-1-2 inner-sanctuary" id="cell-1-2" data-cell="1-2">
+      <rect class="cell-box" data-cell="1-2" x="408" y="281" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="418" y="299" font-family="monospace" font-size="11" fill="#64748B">(1,2)</text>
+      <text class="cell-character" x="465.5" y="346.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">א</text>
+      <text class="cell-value" x="465.5" y="376.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">1</text>
+    </g>
+    <g class="cell cell-1-3 outer-wall" id="cell-1-3" data-cell="1-3">
+      <rect class="cell-box" data-cell="1-3" x="539" y="281" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="549" y="299" font-family="monospace" font-size="11" fill="#64748B">(1,3)</text>
+      <text class="cell-character" x="596.5" y="346.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">ז</text>
+      <text class="cell-value" x="596.5" y="376.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">7</text>
+    </g>
+    <g class="cell cell-2-0 outer-wall" id="cell-2-0" data-cell="2-0">
+      <rect class="cell-box" data-cell="2-0" x="146" y="412" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="156" y="430" font-family="monospace" font-size="11" fill="#64748B">(2,0)</text>
+      <text class="cell-character" x="203.5" y="477.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">מ</text>
+      <text class="cell-value" x="203.5" y="507.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">40</text>
+    </g>
+    <g class="cell cell-2-1 inner-sanctuary" id="cell-2-1" data-cell="2-1">
+      <rect class="cell-box" data-cell="2-1" x="277" y="412" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="287" y="430" font-family="monospace" font-size="11" fill="#64748B">(2,1)</text>
+      <text class="cell-character" x="334.5" y="477.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">א</text>
+      <text class="cell-value" x="334.5" y="507.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">1</text>
+    </g>
+    <g class="cell cell-2-2 inner-sanctuary" id="cell-2-2" data-cell="2-2">
+      <rect class="cell-box" data-cell="2-2" x="408" y="412" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="418" y="430" font-family="monospace" font-size="11" fill="#64748B">(2,2)</text>
+      <text class="cell-character" x="465.5" y="477.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">פ</text>
+      <text class="cell-value" x="465.5" y="507.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">80</text>
+    </g>
+    <g class="cell cell-2-3 outer-wall" id="cell-2-3" data-cell="2-3">
+      <rect class="cell-box" data-cell="2-3" x="539" y="412" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="549" y="430" font-family="monospace" font-size="11" fill="#64748B">(2,3)</text>
+      <text class="cell-character" x="596.5" y="477.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">ם</text>
+      <text class="cell-value" x="596.5" y="507.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">600</text>
+    </g>
+    <g class="cell cell-3-0 outer-wall" id="cell-3-0" data-cell="3-0">
+      <rect class="cell-box" data-cell="3-0" x="146" y="543" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="156" y="561" font-family="monospace" font-size="11" fill="#64748B">(3,0)</text>
+      <text class="cell-character" x="203.5" y="608.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">מ</text>
+      <text class="cell-value" x="203.5" y="638.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">40</text>
+    </g>
+    <g class="cell cell-3-1 outer-wall" id="cell-3-1" data-cell="3-1">
+      <rect class="cell-box" data-cell="3-1" x="277" y="543" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="287" y="561" font-family="monospace" font-size="11" fill="#64748B">(3,1)</text>
+      <text class="cell-character" x="334.5" y="608.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">ר</text>
+      <text class="cell-value" x="334.5" y="638.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">200</text>
+    </g>
+    <g class="cell cell-3-2 outer-wall" id="cell-3-2" data-cell="3-2">
+      <rect class="cell-box" data-cell="3-2" x="408" y="543" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="418" y="561" font-family="monospace" font-size="11" fill="#64748B">(3,2)</text>
+      <text class="cell-character" x="465.5" y="608.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">נ</text>
+      <text class="cell-value" x="465.5" y="638.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">50</text>
+    </g>
+    <g class="cell cell-3-3 outer-wall" id="cell-3-3" data-cell="3-3">
+      <rect class="cell-box" data-cell="3-3" x="539" y="543" width="115" height="115" rx="12" fill="#131C31" stroke="#334155" stroke-width="1.5"  />
+      <text x="549" y="561" font-family="monospace" font-size="11" fill="#64748B">(3,3)</text>
+      <text class="cell-character" x="596.5" y="608.5" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#F8FAFC">ף</text>
+      <text class="cell-value" x="596.5" y="638.5" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#94A3B8">800</text>
+    </g>
+  </g>
+  <g class="legend-group">
+    <rect x="136" y="678" width="528" height="54" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+    <circle cx="161" cy="705" r="7" fill="#7C3AED" stroke="#F59E0B" stroke-width="2" />
+    <text x="178" y="709" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Keystone Cell (0, 2): Hebrew Tav (ת) = 400 | Paleo-Hebrew Tau Cross Mark (+)</text>
+    <text x="654" y="709" text-anchor="end" font-family="monospace" font-size="15" font-weight="700" fill="#10B981">Grand Total: 3916</text>
+  </g>
+</svg>

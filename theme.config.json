@@ -1,0 +1,139 @@
+{
+  "$schema": "./src/features/visualizers/theme-engine/theme-config.schema.json",
+  "version": "1.0.0",
+  "activeTheme": "canonical-dark",
+  "themes": {
+    "canonical-dark": {
+      "name": "canonical-dark",
+      "description": "Default canonical 24-bit TrueColor theme with warm amber keystone halo and celestial throne core",
+      "tokens": {
+        "matrix": {
+          "background": "#0F172A",
+          "foreground": "#F8FAFC",
+          "coordinate": "#64748B",
+          "empty": "#1E293B"
+        },
+        "wordHighlight": {
+          "start": "#10B981",
+          "body": "#059669",
+          "end": "#0D9488"
+        },
+        "isolation": {
+          "spotlight": "#38BDF8",
+          "dimmedBg": "#090D16",
+          "dimmedFg": "#334155",
+          "keystoneBg": "#78350F",
+          "keystoneFg": "#FDE68A",
+          "sanctuaryBg": "#1E3A8A",
+          "sanctuaryFg": "#93C5FD"
+        },
+        "borders": {
+          "primary": "#475569",
+          "subtle": "#334155",
+          "highlight": "#38BDF8"
+        },
+        "badges": {
+          "success": "#22C55E",
+          "warning": "#F59E0B",
+          "error": "#EF4444",
+          "info": "#3B82F6"
+        }
+      },
+      "ringAlphabet": [
+        "#E63946", "#F1FAEE", "#A8DADC", "#457B9D", "#1D3557",
+        "#2A9D8F", "#E9C46A", "#F4A261", "#E76F51", "#264653",
+        "#6A4C93", "#1982C4", "#8AC926", "#FFCA3A", "#FF595E",
+        "#0077B6", "#00B4D8", "#90E0EF", "#03045E", "#7209B7",
+        "#F72585", "#4CC9F0"
+      ]
+    },
+    "cyberpunk": {
+      "name": "cyberpunk",
+      "description": "High-contrast neon cyberpunk palette with vivid magenta, cyan, and acid green accents",
+      "tokens": {
+        "matrix": {
+          "background": "#0D0221",
+          "foreground": "#00F0FF",
+          "coordinate": "#FF007F",
+          "empty": "#1D0047"
+        },
+        "wordHighlight": {
+          "start": "#00FF66",
+          "body": "#00CC44",
+          "end": "#009933"
+        },
+        "isolation": {
+          "spotlight": "#FFE600",
+          "dimmedBg": "#050014",
+          "dimmedFg": "#3F1D68",
+          "keystoneBg": "#FF5E00",
+          "keystoneFg": "#FFF500",
+          "sanctuaryBg": "#7928CA",
+          "sanctuaryFg": "#FF0080"
+        },
+        "borders": {
+          "primary": "#00F0FF",
+          "subtle": "#54007C",
+          "highlight": "#FFE600"
+        },
+        "badges": {
+          "success": "#00FF66",
+          "warning": "#FFE600",
+          "error": "#FF003C",
+          "info": "#00F0FF"
+        }
+      },
+      "ringAlphabet": [
+        "#FF0055", "#00F0FF", "#FFE600", "#7928CA", "#00FF66",
+        "#FF00AA", "#00FFFF", "#FF9900", "#AA00FF", "#33FF00",
+        "#FF3366", "#00CCFF", "#FFFF33", "#9933FF", "#66FF33",
+        "#FF0066", "#33FFFF", "#FFCC00", "#CC00FF", "#00FF99",
+        "#FF6699", "#33CCFF"
+      ]
+    },
+    "monochrome": {
+      "name": "monochrome",
+      "description": "High-legibility grayscale and slate palette for minimal or monochrome terminal environments",
+      "tokens": {
+        "matrix": {
+          "background": "#000000",
+          "foreground": "#FFFFFF",
+          "coordinate": "#888888",
+          "empty": "#222222"
+        },
+        "wordHighlight": {
+          "start": "#CCCCCC",
+          "body": "#999999",
+          "end": "#666666"
+        },
+        "isolation": {
+          "spotlight": "#FFFFFF",
+          "dimmedBg": "#111111",
+          "dimmedFg": "#555555",
+          "keystoneBg": "#444444",
+          "keystoneFg": "#EEEEEE",
+          "sanctuaryBg": "#333333",
+          "sanctuaryFg": "#DDDDDD"
+        },
+        "borders": {
+          "primary": "#777777",
+          "subtle": "#444444",
+          "highlight": "#CCCCCC"
+        },
+        "badges": {
+          "success": "#FFFFFF",
+          "warning": "#AAAAAA",
+          "error": "#777777",
+          "info": "#DDDDDD"
+        }
+      },
+      "ringAlphabet": [
+        "#FFFFFF", "#EEEEEE", "#DDDDDD", "#CCCCCC", "#BBBBBB",
+        "#AAAAAA", "#999999", "#888888", "#777777", "#666666",
+        "#555555", "#666666", "#777777", "#888888", "#999999",
+        "#AAAAAA", "#BBBBBB", "#CCCCCC", "#DDDDDD", "#EEEEEE",
+        "#F5F5F5", "#E0E0E0"
+      ]
+    }
+  }
+}

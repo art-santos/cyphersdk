@@ -1,0 +1,43 @@
+[
+  {
+    "bindings": {
+      "ctrl-t": "terminal_panel::Toggle",
+      "ctrl-e": "project_panel::ToggleFocus",
+      "ctrl-1": "workspace::FocusCenterPane",
+      "ctrl-\\": "pane::SplitRight"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-t": "terminal_panel::Toggle",
+      "ctrl-shift-t": "workspace::NewTerminal",
+      "ctrl-e": "project_panel::ToggleFocus",
+      "ctrl-1": "workspace::FocusCenterPane",
+      "ctrl-\\": "pane::SplitRight"
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "ctrl-1": "workspace::FocusCenterPane",
+      "ctrl-\\": "pane::SplitRight",
+      "ctrl-w": "pane::CloseActiveItem"
+    }
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "ctrl-c": "project_panel::CopyPath",
+      "ctrl-1": "workspace::FocusCenterPane"
+    }
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "ctrl-c": "project_panel::CopyPath",
+      "ctrl-shift-c": "project_panel::CopyRelativePath",
+      "ctrl-1": "workspace::FocusCenterPane"
+    }
+  }
+]

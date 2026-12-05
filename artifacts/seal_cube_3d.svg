@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <filter id="glow-centroid" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="centroid-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD700" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#0A0E1A" />
+  <g class="header-group">
+    <text x="400" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC" letter-spacing="1.5">3D CUBE OF GRACE (GREEK PLANTEXT)</text>
+    <text x="400" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Centroid (1,1,1) = 'Ο' (70) | Line 1 Total = 5057 | Invariant Energy</text>
+  </g>
+  <g class="lattice-edges" stroke="#334155" stroke-width="1.5" opacity="0.6">
+    <line class="lattice-edge" x1="374.2145611665157" y1="443.36010623453814" x2="460.22552581685983" y2="468.81251326767904" />
+    <line class="lattice-edge" x1="374.2145611665157" y1="443.36010623453814" x2="374.2145611665157" y2="348.1977885956899" />
+    <line class="lattice-edge" x1="374.2145611665157" y1="443.36010623453814" x2="313.98903534965586" y2="479.7099106057073" />
+    <line class="lattice-edge" x1="460.22552581685983" y1="468.81251326767904" x2="546.236490467204" y2="494.26492030082" />
+    <line class="lattice-edge" x1="460.22552581685983" y1="468.81251326767904" x2="460.22552581685983" y2="373.65019562883083" />
+    <line class="lattice-edge" x1="460.22552581685983" y1="468.81251326767904" x2="400" y2="505.1623176388482" />
+    <line class="lattice-edge" x1="546.236490467204" y1="494.26492030082" x2="546.236490467204" y2="399.10260266197173" />
+    <line class="lattice-edge" x1="546.236490467204" y1="494.26492030082" x2="486.01096465034414" y2="530.6147246719892" />
+    <line class="lattice-edge" x1="374.2145611665157" y1="348.1977885956899" x2="460.22552581685983" y2="373.65019562883083" />
+    <line class="lattice-edge" x1="374.2145611665157" y1="348.1977885956899" x2="374.2145611665157" y2="253.03547095684166" />
+    <line class="lattice-edge" x1="374.2145611665157" y1="348.1977885956899" x2="313.98903534965586" y2="384.5475929668591" />
+    <line class="lattice-edge" x1="460.22552581685983" y1="373.65019562883083" x2="546.236490467204" y2="399.10260266197173" />
+    <line class="lattice-edge" x1="460.22552581685983" y1="373.65019562883083" x2="460.22552581685983" y2="278.48787798998256" />
+    <line class="lattice-edge" x1="460.22552581685983" y1="373.65019562883083" x2="400" y2="410" />
+    <line class="lattice-edge" x1="546.236490467204" y1="399.10260266197173" x2="546.236490467204" y2="303.94028502312347" />
+    <line class="lattice-edge" x1="546.236490467204" y1="399.10260266197173" x2="486.01096465034414" y2="435.4524070331409" />
+    <line class="lattice-edge" x1="374.2145611665157" y1="253.03547095684166" x2="460.22552581685983" y2="278.48787798998256" />
+    <line class="lattice-edge" x1="374.2145611665157" y1="253.03547095684166" x2="313.98903534965586" y2="289.38527532801083" />
+    <line class="lattice-edge" x1="460.22552581685983" y1="278.48787798998256" x2="546.236490467204" y2="303.94028502312347" />
+    <line class="lattice-edge" x1="460.22552581685983" y1="278.48787798998256" x2="400" y2="314.8376823611518" />
+    <line class="lattice-edge" x1="546.236490467204" y1="303.94028502312347" x2="486.01096465034414" y2="340.2900893942927" />
+    <line class="lattice-edge" x1="313.98903534965586" y1="479.7099106057073" x2="400" y2="505.1623176388482" />
+    <line class="lattice-edge" x1="313.98903534965586" y1="479.7099106057073" x2="313.98903534965586" y2="384.5475929668591" />
+    <line class="lattice-edge" x1="313.98903534965586" y1="479.7099106057073" x2="253.763509532796" y2="516.0597149768765" />
+    <line class="lattice-edge" x1="400" y1="505.1623176388482" x2="486.01096465034414" y2="530.6147246719892" />
+    <line class="lattice-edge" x1="400" y1="505.1623176388482" x2="400" y2="410" />
+    <line class="lattice-edge" x1="400" y1="505.1623176388482" x2="339.77447418314017" y2="541.5121220100175" />
+    <line class="lattice-edge" x1="486.01096465034414" y1="530.6147246719892" x2="486.01096465034414" y2="435.4524070331409" />
+    <line class="lattice-edge" x1="486.01096465034414" y1="530.6147246719892" x2="425.7854388334843" y2="566.9645290431583" />
+    <line class="lattice-edge" x1="313.98903534965586" y1="384.5475929668591" x2="400" y2="410" />
+    <line class="lattice-edge" x1="313.98903534965586" y1="384.5475929668591" x2="313.98903534965586" y2="289.38527532801083" />
+    <line class="lattice-edge" x1="313.98903534965586" y1="384.5475929668591" x2="253.763509532796" y2="420.89739733802827" />
+    <line class="lattice-edge" x1="400" y1="410" x2="486.01096465034414" y2="435.4524070331409" />
+    <line class="lattice-edge" x1="400" y1="410" x2="400" y2="314.8376823611518" />
+    <line class="lattice-edge" x1="400" y1="410" x2="339.77447418314017" y2="446.34980437116917" />
+    <line class="lattice-edge" x1="486.01096465034414" y1="435.4524070331409" x2="486.01096465034414" y2="340.2900893942927" />
+    <line class="lattice-edge" x1="486.01096465034414" y1="435.4524070331409" x2="425.7854388334843" y2="471.8022114043101" />
+    <line class="lattice-edge" x1="313.98903534965586" y1="289.38527532801083" x2="400" y2="314.8376823611518" />
+    <line class="lattice-edge" x1="313.98903534965586" y1="289.38527532801083" x2="253.763509532796" y2="325.73507969918" />
+    <line class="lattice-edge" x1="400" y1="314.8376823611518" x2="486.01096465034414" y2="340.2900893942927" />
+    <line class="lattice-edge" x1="400" y1="314.8376823611518" x2="339.77447418314017" y2="351.18748673232096" />
+    <line class="lattice-edge" x1="486.01096465034414" y1="340.2900893942927" x2="425.7854388334843" y2="376.63989376546186" />
+    <line class="lattice-edge" x1="253.763509532796" y1="516.0597149768765" x2="339.77447418314017" y2="541.5121220100175" />
+    <line class="lattice-edge" x1="253.763509532796" y1="516.0597149768765" x2="253.763509532796" y2="420.89739733802827" />
+    <line class="lattice-edge" x1="339.77447418314017" y1="541.5121220100175" x2="425.7854388334843" y2="566.9645290431583" />
+    <line class="lattice-edge" x1="339.77447418314017" y1="541.5121220100175" x2="339.77447418314017" y2="446.34980437116917" />
+    <line class="lattice-edge" x1="425.7854388334843" y1="566.9645290431583" x2="425.7854388334843" y2="471.8022114043101" />
+    <line class="lattice-edge" x1="253.763509532796" y1="420.89739733802827" x2="339.77447418314017" y2="446.34980437116917" />
+    <line class="lattice-edge" x1="253.763509532796" y1="420.89739733802827" x2="253.763509532796" y2="325.73507969918" />
+    <line class="lattice-edge" x1="339.77447418314017" y1="446.34980437116917" x2="425.7854388334843" y2="471.8022114043101" />
+    <line class="lattice-edge" x1="339.77447418314017" y1="446.34980437116917" x2="339.77447418314017" y2="351.18748673232096" />
+    <line class="lattice-edge" x1="425.7854388334843" y1="471.8022114043101" x2="425.7854388334843" y2="376.63989376546186" />
+    <line class="lattice-edge" x1="253.763509532796" y1="325.73507969918" x2="339.77447418314017" y2="351.18748673232096" />
+    <line class="lattice-edge" x1="339.77447418314017" y1="351.18748673232096" x2="425.7854388334843" y2="376.63989376546186" />
+  </g>
+  <g class="space-diagonals">
+    <line class="space-diagonal space-diagonal-1" data-sum="478" x1="374.2145611665157" y1="443.36010623453814" x2="425.7854388334843" y2="376.63989376546186" stroke="#EC4899" stroke-width="3" stroke-dasharray="6 4" opacity="0.85" />
+    <line class="space-diagonal space-diagonal-2" data-sum="371" x1="546.236490467204" y1="494.26492030082" x2="253.763509532796" y2="325.73507969918" stroke="#3B82F6" stroke-width="3" stroke-dasharray="6 4" opacity="0.85" />
+    <line class="space-diagonal space-diagonal-3" data-sum="970" x1="374.2145611665157" y1="253.03547095684166" x2="425.7854388334843" y2="566.9645290431583" stroke="#10B981" stroke-width="3" stroke-dasharray="6 4" opacity="0.85" />
+    <line class="space-diagonal space-diagonal-4" data-sum="540" x1="253.763509532796" y1="516.0597149768765" x2="546.236490467204" y2="303.94028502312347" stroke="#F59E0B" stroke-width="3" stroke-dasharray="6 4" opacity="0.85" />
+  </g>
+  <g class="cube-nodes">
+    <g class="cube-node cube-node-2-0-0" id="node-2-0-0" data-node="2-0-0">
+      <circle class="node-circle" cx="253.763509532796" cy="516.0597149768765" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="253.763509532796" y="514.0597149768765" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ο</text>
+      <text class="node-value" x="253.763509532796" y="528.0597149768765" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">70</text>
+    </g>
+    <g class="cube-node cube-node-2-0-1" id="node-2-0-1" data-node="2-0-1">
+      <circle class="node-circle" cx="339.77447418314017" cy="541.5121220100175" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="339.77447418314017" y="539.5121220100175" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Υ</text>
+      <text class="node-value" x="339.77447418314017" y="553.5121220100175" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">400</text>
+    </g>
+    <g class="cube-node cube-node-2-1-0" id="node-2-1-0" data-node="2-1-0">
+      <circle class="node-circle" cx="253.763509532796" cy="420.89739733802827" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="253.763509532796" y="418.89739733802827" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ρ</text>
+      <text class="node-value" x="253.763509532796" y="432.89739733802827" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">100</text>
+    </g>
+    <g class="cube-node cube-node-1-0-0" id="node-1-0-0" data-node="1-0-0">
+      <circle class="node-circle" cx="313.98903534965586" cy="479.7099106057073" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="313.98903534965586" y="477.7099106057073" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Κ</text>
+      <text class="node-value" x="313.98903534965586" y="491.7099106057073" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">20</text>
+    </g>
+    <g class="cube-node cube-node-2-0-2" id="node-2-0-2" data-node="2-0-2">
+      <circle class="node-circle" cx="425.7854388334843" cy="566.9645290431583" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="425.7854388334843" y="564.9645290431583" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Χ</text>
+      <text class="node-value" x="425.7854388334843" y="578.9645290431583" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">600</text>
+    </g>
+    <g class="cube-node cube-node-2-1-1" id="node-2-1-1" data-node="2-1-1">
+      <circle class="node-circle" cx="339.77447418314017" cy="446.34980437116917" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="339.77447418314017" y="444.34980437116917" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ι</text>
+      <text class="node-value" x="339.77447418314017" y="458.34980437116917" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">10</text>
+    </g>
+    <g class="cube-node cube-node-1-0-1" id="node-1-0-1" data-node="1-0-1">
+      <circle class="node-circle" cx="400" cy="505.1623176388482" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="400" y="503.1623176388482" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Υ</text>
+      <text class="node-value" x="400" y="517.1623176388482" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">400</text>
+    </g>
+    <g class="cube-node cube-node-2-2-0" id="node-2-2-0" data-node="2-2-0">
+      <circle class="node-circle" cx="253.763509532796" cy="325.73507969918" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="253.763509532796" y="323.73507969918" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Τ</text>
+      <text class="node-value" x="253.763509532796" y="337.73507969918" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">300</text>
+    </g>
+    <g class="cube-node cube-node-1-1-0" id="node-1-1-0" data-node="1-1-0">
+      <circle class="node-circle" cx="313.98903534965586" cy="384.5475929668591" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="313.98903534965586" y="382.5475929668591" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ι</text>
+      <text class="node-value" x="313.98903534965586" y="396.5475929668591" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">10</text>
+    </g>
+    <g class="cube-node cube-node-0-0-0" id="node-0-0-0" data-node="0-0-0">
+      <circle class="node-circle" cx="374.2145611665157" cy="443.36010623453814" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="374.2145611665157" y="441.36010623453814" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Η</text>
+      <text class="node-value" x="374.2145611665157" y="455.36010623453814" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">8</text>
+    </g>
+    <g class="cube-node cube-node-2-1-2" id="node-2-1-2" data-node="2-1-2">
+      <circle class="node-circle" cx="425.7854388334843" cy="471.8022114043101" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="425.7854388334843" y="469.8022114043101" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Σ</text>
+      <text class="node-value" x="425.7854388334843" y="483.8022114043101" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">200</text>
+    </g>
+    <g class="cube-node cube-node-1-0-2" id="node-1-0-2" data-node="1-0-2">
+      <circle class="node-circle" cx="486.01096465034414" cy="530.6147246719892" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="486.01096465034414" y="528.6147246719892" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ρ</text>
+      <text class="node-value" x="486.01096465034414" y="542.6147246719892" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">100</text>
+    </g>
+    <g class="cube-node cube-node-2-2-1" id="node-2-2-1" data-node="2-2-1">
+      <circle class="node-circle" cx="339.77447418314017" cy="351.18748673232096" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="339.77447418314017" y="349.18748673232096" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ο</text>
+      <text class="node-value" x="339.77447418314017" y="363.18748673232096" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">70</text>
+    </g>
+    <g class="cube-node cube-node-1-1-1 centroid" id="node-1-1-1" data-node="1-1-1" data-centroid="true">
+      <circle class="node-circle" cx="400" cy="410" r="25" fill="url(#centroid-grad)" stroke="#F59E0B" stroke-width="3.5" filter="url(#glow-centroid)" />
+      <text class="node-character" x="400" y="408" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="20" font-weight="bold" fill="#1E1B4B">Ο</text>
+      <text class="node-value" x="400" y="422" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#78350F">70</text>
+    </g>
+    <g class="cube-node cube-node-0-0-1" id="node-0-0-1" data-node="0-0-1">
+      <circle class="node-circle" cx="460.22552581685983" cy="468.81251326767904" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="460.22552581685983" y="466.81251326767904" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Χ</text>
+      <text class="node-value" x="460.22552581685983" y="480.81251326767904" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">600</text>
+    </g>
+    <g class="cube-node cube-node-1-2-0" id="node-1-2-0" data-node="1-2-0">
+      <circle class="node-circle" cx="313.98903534965586" cy="289.38527532801083" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="313.98903534965586" y="287.38527532801083" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ι</text>
+      <text class="node-value" x="313.98903534965586" y="301.38527532801083" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">10</text>
+    </g>
+    <g class="cube-node cube-node-0-1-0" id="node-0-1-0" data-node="0-1-0">
+      <circle class="node-circle" cx="374.2145611665157" cy="348.1977885956899" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="374.2145611665157" y="346.1977885956899" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ρ</text>
+      <text class="node-value" x="374.2145611665157" y="360.1977885956899" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">100</text>
+    </g>
+    <g class="cube-node cube-node-2-2-2" id="node-2-2-2" data-node="2-2-2">
+      <circle class="node-circle" cx="425.7854388334843" cy="376.63989376546186" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="425.7854388334843" y="374.63989376546186" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Υ</text>
+      <text class="node-value" x="425.7854388334843" y="388.63989376546186" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">400</text>
+    </g>
+    <g class="cube-node cube-node-1-1-2" id="node-1-1-2" data-node="1-1-2">
+      <circle class="node-circle" cx="486.01096465034414" cy="435.4524070331409" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="486.01096465034414" y="433.4524070331409" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Υ</text>
+      <text class="node-value" x="486.01096465034414" y="447.4524070331409" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">400</text>
+    </g>
+    <g class="cube-node cube-node-0-0-2" id="node-0-0-2" data-node="0-0-2">
+      <circle class="node-circle" cx="546.236490467204" cy="494.26492030082" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="546.236490467204" y="492.26492030082" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Α</text>
+      <text class="node-value" x="546.236490467204" y="506.26492030082" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">1</text>
+    </g>
+    <g class="cube-node cube-node-1-2-1" id="node-1-2-1" data-node="1-2-1">
+      <circle class="node-circle" cx="400" cy="314.8376823611518" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="400" y="312.8376823611518" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Η</text>
+      <text class="node-value" x="400" y="326.8376823611518" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">8</text>
+    </g>
+    <g class="cube-node cube-node-0-1-1" id="node-0-1-1" data-node="0-1-1">
+      <circle class="node-circle" cx="460.22552581685983" cy="373.65019562883083" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="460.22552581685983" y="371.65019562883083" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ι</text>
+      <text class="node-value" x="460.22552581685983" y="385.65019562883083" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">10</text>
+    </g>
+    <g class="cube-node cube-node-0-2-0" id="node-0-2-0" data-node="0-2-0">
+      <circle class="node-circle" cx="374.2145611665157" cy="253.03547095684166" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="374.2145611665157" y="251.03547095684166" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Τ</text>
+      <text class="node-value" x="374.2145611665157" y="265.03547095684166" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">300</text>
+    </g>
+    <g class="cube-node cube-node-1-2-2" id="node-1-2-2" data-node="1-2-2">
+      <circle class="node-circle" cx="486.01096465034414" cy="340.2900893942927" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="486.01096465034414" y="338.2900893942927" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Σ</text>
+      <text class="node-value" x="486.01096465034414" y="352.2900893942927" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">200</text>
+    </g>
+    <g class="cube-node cube-node-0-1-2" id="node-0-1-2" data-node="0-1-2">
+      <circle class="node-circle" cx="546.236490467204" cy="399.10260266197173" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="546.236490467204" y="397.10260266197173" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Σ</text>
+      <text class="node-value" x="546.236490467204" y="411.10260266197173" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">200</text>
+    </g>
+    <g class="cube-node cube-node-0-2-1" id="node-0-2-1" data-node="0-2-1">
+      <circle class="node-circle" cx="460.22552581685983" cy="278.48787798998256" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="460.22552581685983" y="276.48787798998256" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Ο</text>
+      <text class="node-value" x="460.22552581685983" y="290.48787798998256" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">70</text>
+    </g>
+    <g class="cube-node cube-node-0-2-2" id="node-0-2-2" data-node="0-2-2">
+      <circle class="node-circle" cx="546.236490467204" cy="303.94028502312347" r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5"  />
+      <text class="node-character" x="546.236490467204" y="301.94028502312347" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#F8FAFC">Υ</text>
+      <text class="node-value" x="546.236490467204" y="315.94028502312347" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#94A3B8">400</text>
+    </g>
+  </g>
+  <g class="cube-legend">
+    <rect x="40" y="735" width="720" height="48" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+    <circle cx="60" cy="759" r="8" fill="#FFD700" />
+    <text x="80" y="764" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Centroid (1, 1, 1): Letter 'Ο' (70) | Space Diagonals: 478, 371, 970, 540 (Reciprocals: 141)</text>
+    <text x="740" y="764" text-anchor="end" font-family="monospace" font-size="14" font-weight="800" fill="#10B981">Grand Total: 5057</text>
+  </g>
+</svg>

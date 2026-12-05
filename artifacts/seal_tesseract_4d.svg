@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <filter id="glow-keystone" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glow-throne" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glow-gold" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="keystone-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#4C1D95" />
+    </linearGradient>
+    <linearGradient id="throne-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="amber-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#0A0E1A" />
+  <g class="header-group">
+    <text x="400" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC" letter-spacing="1.5">REVELATION 22:21 - 4D TESSERACT HYPERCUBE</text>
+    <text x="400" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#94A3B8">16 Vertices | 32 Edges | Keystone Tav (0,0,1,0) [400] | Invariant Ribbon = 3916</text>
+  </g>
+  <g class="tesseract-edges" id="edges-group">
+    <line class="tesseract-edge edge-0-1 axis-W" data-u="0" data-v="1" data-axis="W" x1="378.98964243197577" y1="437.18230878369775" x2="362.18135637755637" y2="458.92815581065594" stroke="#38BDF8" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-0-2 axis-Z" data-u="0" data-v="2" data-axis="Z" x1="378.98964243197577" y1="437.18230878369775" x2="280.8443411007968" y2="496.41902701819566" stroke="#10B981" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-0-4 axis-Y" data-u="0" data-v="4" data-axis="Y" x1="378.98964243197577" y1="437.18230878369775" x2="378.98964243197577" y2="282.1029763352043" stroke="#F59E0B" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-0-8 axis-X" data-u="0" data-v="8" data-axis="X" x1="378.98964243197577" y1="437.18230878369775" x2="519.1556588992032" y2="478.66030543029774" stroke="#EF4444" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-1-3 axis-Z" data-u="1" data-v="3" data-axis="Z" x1="362.18135637755637" y1="458.92815581065594" x2="185.51981398143417" y2="565.5542486327522" stroke="#10B981" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-1-5 axis-Y" data-u="1" data-v="5" data-axis="Y" x1="362.18135637755637" y1="458.92815581065594" x2="362.18135637755637" y2="179.78535740336775" stroke="#F59E0B" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-1-9 axis-X" data-u="1" data-v="9" data-axis="X" x1="362.18135637755637" y1="458.92815581065594" x2="614.4801860185659" y2="533.588549774536" stroke="#EF4444" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-2-3 axis-W" data-u="2" data-v="3" data-axis="W" x1="280.8443411007968" y1="496.41902701819566" x2="185.51981398143417" y2="565.5542486327522" stroke="#38BDF8" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-2-6 axis-Y" data-u="2" data-v="6" data-axis="Y" x1="280.8443411007968" y1="496.41902701819566" x2="280.8443411007968" y2="341.33969456970226" stroke="#F59E0B" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-2-10 axis-X" data-u="2" data-v="10" data-axis="X" x1="280.8443411007968" y1="496.41902701819566" x2="421.01035756802423" y2="537.8970236647957" stroke="#EF4444" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-3-7 axis-Y" data-u="3" data-v="7" data-axis="Y" x1="185.51981398143417" y1="565.5542486327522" x2="185.51981398143417" y2="286.4114502254641" stroke="#F59E0B" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-3-11 axis-X" data-u="3" data-v="11" data-axis="X" x1="185.51981398143417" y1="565.5542486327522" x2="437.81864362244363" y2="640.2146425966323" stroke="#EF4444" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-4-5 axis-W" data-u="4" data-v="5" data-axis="W" x1="378.98964243197577" y1="282.1029763352043" x2="362.18135637755637" y2="179.78535740336775" stroke="#38BDF8" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-4-6 axis-Z" data-u="4" data-v="6" data-axis="Z" x1="378.98964243197577" y1="282.1029763352043" x2="280.8443411007968" y2="341.33969456970226" stroke="#10B981" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-4-12 axis-X" data-u="4" data-v="12" data-axis="X" x1="378.98964243197577" y1="282.1029763352043" x2="519.1556588992032" y2="323.58097298180434" stroke="#EF4444" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-5-7 axis-Z" data-u="5" data-v="7" data-axis="Z" x1="362.18135637755637" y1="179.78535740336775" x2="185.51981398143417" y2="286.4114502254641" stroke="#10B981" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-5-13 axis-X" data-u="5" data-v="13" data-axis="X" x1="362.18135637755637" y1="179.78535740336775" x2="614.4801860185659" y2="254.4457513672478" stroke="#EF4444" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-6-7 axis-W" data-u="6" data-v="7" data-axis="W" x1="280.8443411007968" y1="341.33969456970226" x2="185.51981398143417" y2="286.4114502254641" stroke="#38BDF8" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-6-14 axis-X" data-u="6" data-v="14" data-axis="X" x1="280.8443411007968" y1="341.33969456970226" x2="421.01035756802423" y2="382.81769121630225" stroke="#EF4444" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-7-15 axis-X" data-u="7" data-v="15" data-axis="X" x1="185.51981398143417" y1="286.4114502254641" x2="437.81864362244363" y2="361.07184418934406" stroke="#EF4444" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-8-9 axis-W" data-u="8" data-v="9" data-axis="W" x1="519.1556588992032" y1="478.66030543029774" x2="614.4801860185659" y2="533.588549774536" stroke="#38BDF8" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-8-10 axis-Z" data-u="8" data-v="10" data-axis="Z" x1="519.1556588992032" y1="478.66030543029774" x2="421.01035756802423" y2="537.8970236647957" stroke="#10B981" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-8-12 axis-Y" data-u="8" data-v="12" data-axis="Y" x1="519.1556588992032" y1="478.66030543029774" x2="519.1556588992032" y2="323.58097298180434" stroke="#F59E0B" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-9-11 axis-Z" data-u="9" data-v="11" data-axis="Z" x1="614.4801860185659" y1="533.588549774536" x2="437.81864362244363" y2="640.2146425966323" stroke="#10B981" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-9-13 axis-Y" data-u="9" data-v="13" data-axis="Y" x1="614.4801860185659" y1="533.588549774536" x2="614.4801860185659" y2="254.4457513672478" stroke="#F59E0B" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-10-11 axis-W" data-u="10" data-v="11" data-axis="W" x1="421.01035756802423" y1="537.8970236647957" x2="437.81864362244363" y2="640.2146425966323" stroke="#38BDF8" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-10-14 axis-Y" data-u="10" data-v="14" data-axis="Y" x1="421.01035756802423" y1="537.8970236647957" x2="421.01035756802423" y2="382.81769121630225" stroke="#F59E0B" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-11-15 axis-Y" data-u="11" data-v="15" data-axis="Y" x1="437.81864362244363" y1="640.2146425966323" x2="437.81864362244363" y2="361.07184418934406" stroke="#F59E0B" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-12-13 axis-W" data-u="12" data-v="13" data-axis="W" x1="519.1556588992032" y1="323.58097298180434" x2="614.4801860185659" y2="254.4457513672478" stroke="#38BDF8" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-12-14 axis-Z" data-u="12" data-v="14" data-axis="Z" x1="519.1556588992032" y1="323.58097298180434" x2="421.01035756802423" y2="382.81769121630225" stroke="#10B981" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-13-15 axis-Z" data-u="13" data-v="15" data-axis="Z" x1="614.4801860185659" y1="254.4457513672478" x2="437.81864362244363" y2="361.07184418934406" stroke="#10B981" stroke-width="1.8" opacity="0.65" />
+    <line class="tesseract-edge edge-14-15 axis-W" data-u="14" data-v="15" data-axis="W" x1="421.01035756802423" y1="382.81769121630225" x2="437.81864362244363" y2="361.07184418934406" stroke="#38BDF8" stroke-width="1.8" opacity="0.65" />
+  </g>
+  <g class="gray-code-ribbon" id="ribbon-group" data-sum="3916">
+    <path class="ribbon-path" d="M 280.8443411007968 496.41902701819566 L 280.8443411007968 341.33969456970226 L 185.51981398143417 286.4114502254641 L 362.18135637755637 179.78535740336775 L 378.98964243197577 282.1029763352043 L 519.1556588992032 323.58097298180434 L 614.4801860185659 254.4457513672478 L 437.81864362244363 361.07184418934406 L 421.01035756802423 382.81769121630225 L 421.01035756802423 537.8970236647957 L 437.81864362244363 640.2146425966323 L 614.4801860185659 533.588549774536 L 519.1556588992032 478.66030543029774 L 378.98964243197577 437.18230878369775 L 362.18135637755637 458.92815581065594 L 185.51981398143417 565.5542486327522 L 280.8443411007968 496.41902701819566" stroke="#FFD700" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9" stroke-dasharray="8 4" />
+    <line class="ribbon-segment" x1="280.8443411007968" y1="496.41902701819566" x2="280.8443411007968" y2="341.33969456970226" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="280.8443411007968" y1="341.33969456970226" x2="185.51981398143417" y2="286.4114502254641" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="185.51981398143417" y1="286.4114502254641" x2="362.18135637755637" y2="179.78535740336775" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="362.18135637755637" y1="179.78535740336775" x2="378.98964243197577" y2="282.1029763352043" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="378.98964243197577" y1="282.1029763352043" x2="519.1556588992032" y2="323.58097298180434" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="519.1556588992032" y1="323.58097298180434" x2="614.4801860185659" y2="254.4457513672478" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="614.4801860185659" y1="254.4457513672478" x2="437.81864362244363" y2="361.07184418934406" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="437.81864362244363" y1="361.07184418934406" x2="421.01035756802423" y2="382.81769121630225" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="421.01035756802423" y1="382.81769121630225" x2="421.01035756802423" y2="537.8970236647957" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="421.01035756802423" y1="537.8970236647957" x2="437.81864362244363" y2="640.2146425966323" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="437.81864362244363" y1="640.2146425966323" x2="614.4801860185659" y2="533.588549774536" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="614.4801860185659" y1="533.588549774536" x2="519.1556588992032" y2="478.66030543029774" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="519.1556588992032" y1="478.66030543029774" x2="378.98964243197577" y2="437.18230878369775" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="378.98964243197577" y1="437.18230878369775" x2="362.18135637755637" y2="458.92815581065594" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="362.18135637755637" y1="458.92815581065594" x2="185.51981398143417" y2="565.5542486327522" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+    <line class="ribbon-segment" x1="185.51981398143417" y1="565.5542486327522" x2="280.8443411007968" y2="496.41902701819566" stroke="#FFD700" stroke-width="1.5" opacity="0.75" />
+  </g>
+  <g class="tesseract-vertices" id="vertices-group">
+    <g class="tesseract-vertex vertex-3 outer-wall" id="vertex-3" data-index="3" data-char="נ" data-value="50">
+      <circle class="vertex-circle" cx="185.51981398143417" cy="565.5542486327522" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="185.51981398143417" y="569.5542486327522" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">נ</text>
+      <text class="vertex-val" x="185.51981398143417" y="592.5542486327522" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">50</text>
+    </g>
+    <g class="tesseract-vertex vertex-2 keystone outer-wall" id="vertex-2" data-index="2" data-char="ת" data-value="400" data-keystone="true">
+      <circle class="vertex-circle" cx="280.8443411007968" cy="496.41902701819566" r="22" fill="url(#keystone-grad)" stroke="#F59E0B" stroke-width="3.5" filter="url(#glow-keystone)" />
+      <g class="keystone-cross-mark" title="Paleo-Hebrew Tau / Sign of the Cross">
+        <path d="M 289.8443411007968 480.41902701819566 L 303.8443411007968 480.41902701819566 M 296.8443411007968 473.41902701819566 L 296.8443411007968 487.41902701819566" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" />
+        <text x="296.8443411007968" y="492.41902701819566" text-anchor="middle" font-family="monospace" font-size="8" font-weight="bold" fill="#FBBF24">+</text>
+      </g>
+      <text class="vertex-char" x="280.8443411007968" y="500.41902701819566" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="18" font-weight="bold" fill="#FFD700">ת</text>
+      <text class="vertex-val" x="280.8443411007968" y="531.4190270181957" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#F59E0B">400</text>
+    </g>
+    <g class="tesseract-vertex vertex-11 outer-wall" id="vertex-11" data-index="11" data-char="ם" data-value="600">
+      <circle class="vertex-circle" cx="437.81864362244363" cy="640.2146425966323" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="437.81864362244363" y="644.2146425966323" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">ם</text>
+      <text class="vertex-val" x="437.81864362244363" y="667.2146425966323" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">600</text>
+    </g>
+    <g class="tesseract-vertex vertex-7 outer-wall" id="vertex-7" data-index="7" data-char="ז" data-value="7">
+      <circle class="vertex-circle" cx="185.51981398143417" cy="286.4114502254641" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="185.51981398143417" y="290.4114502254641" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">ז</text>
+      <text class="vertex-val" x="185.51981398143417" y="313.4114502254641" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">7</text>
+    </g>
+    <g class="tesseract-vertex vertex-10 throne inner-sanctuary" id="vertex-10" data-index="10" data-char="פ" data-value="80">
+      <circle class="vertex-circle" cx="421.01035756802423" cy="537.8970236647957" r="17" fill="url(#throne-grad)" stroke="#38BDF8" stroke-width="2.5" filter="url(#glow-throne)" />
+      <text class="vertex-char" x="421.01035756802423" y="541.8970236647957" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#93C5FD">פ</text>
+      <text class="vertex-val" x="421.01035756802423" y="567.8970236647957" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#60A5FA">80</text>
+    </g>
+    <g class="tesseract-vertex vertex-1 outer-wall" id="vertex-1" data-index="1" data-char="ז" data-value="7">
+      <circle class="vertex-circle" cx="362.18135637755637" cy="458.92815581065594" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="362.18135637755637" y="462.92815581065594" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">ז</text>
+      <text class="vertex-val" x="362.18135637755637" y="485.92815581065594" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">7</text>
+    </g>
+    <g class="tesseract-vertex vertex-6 throne inner-sanctuary" id="vertex-6" data-index="6" data-char="א" data-value="1">
+      <circle class="vertex-circle" cx="280.8443411007968" cy="341.33969456970226" r="17" fill="url(#throne-grad)" stroke="#38BDF8" stroke-width="2.5" filter="url(#glow-throne)" />
+      <text class="vertex-char" x="280.8443411007968" y="345.33969456970226" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#93C5FD">א</text>
+      <text class="vertex-val" x="280.8443411007968" y="371.33969456970226" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#60A5FA">1</text>
+    </g>
+    <g class="tesseract-vertex vertex-0 outer-wall" id="vertex-0" data-index="0" data-char="ף" data-value="800">
+      <circle class="vertex-circle" cx="378.98964243197577" cy="437.18230878369775" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="378.98964243197577" y="441.18230878369775" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">ף</text>
+      <text class="vertex-val" x="378.98964243197577" y="464.18230878369775" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">800</text>
+    </g>
+    <g class="tesseract-vertex vertex-14 outer-wall" id="vertex-14" data-index="14" data-char="נ" data-value="50">
+      <circle class="vertex-circle" cx="421.01035756802423" cy="382.81769121630225" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="421.01035756802423" y="386.81769121630225" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">נ</text>
+      <text class="vertex-val" x="421.01035756802423" y="409.81769121630225" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">50</text>
+    </g>
+    <g class="tesseract-vertex vertex-8 outer-wall" id="vertex-8" data-index="8" data-char="מ" data-value="40">
+      <circle class="vertex-circle" cx="519.1556588992032" cy="478.66030543029774" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="519.1556588992032" y="482.66030543029774" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">מ</text>
+      <text class="vertex-val" x="519.1556588992032" y="505.66030543029774" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">40</text>
+    </g>
+    <g class="tesseract-vertex vertex-15 outer-wall" id="vertex-15" data-index="15" data-char="ף" data-value="800">
+      <circle class="vertex-circle" cx="437.81864362244363" cy="361.07184418934406" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="437.81864362244363" y="365.07184418934406" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">ף</text>
+      <text class="vertex-val" x="437.81864362244363" y="388.07184418934406" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">800</text>
+    </g>
+    <g class="tesseract-vertex vertex-4 outer-wall" id="vertex-4" data-index="4" data-char="ף" data-value="800">
+      <circle class="vertex-circle" cx="378.98964243197577" cy="282.1029763352043" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="378.98964243197577" y="286.1029763352043" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">ף</text>
+      <text class="vertex-val" x="378.98964243197577" y="309.1029763352043" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">800</text>
+    </g>
+    <g class="tesseract-vertex vertex-9 throne inner-sanctuary" id="vertex-9" data-index="9" data-char="א" data-value="1">
+      <circle class="vertex-circle" cx="614.4801860185659" cy="533.588549774536" r="17" fill="url(#throne-grad)" stroke="#38BDF8" stroke-width="2.5" filter="url(#glow-throne)" />
+      <text class="vertex-char" x="614.4801860185659" y="537.588549774536" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#93C5FD">א</text>
+      <text class="vertex-val" x="614.4801860185659" y="563.588549774536" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#60A5FA">1</text>
+    </g>
+    <g class="tesseract-vertex vertex-5 throne inner-sanctuary" id="vertex-5" data-index="5" data-char="מ" data-value="40">
+      <circle class="vertex-circle" cx="362.18135637755637" cy="179.78535740336775" r="17" fill="url(#throne-grad)" stroke="#38BDF8" stroke-width="2.5" filter="url(#glow-throne)" />
+      <text class="vertex-char" x="362.18135637755637" y="183.78535740336775" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#93C5FD">מ</text>
+      <text class="vertex-val" x="362.18135637755637" y="209.78535740336775" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#60A5FA">40</text>
+    </g>
+    <g class="tesseract-vertex vertex-12 outer-wall" id="vertex-12" data-index="12" data-char="מ" data-value="40">
+      <circle class="vertex-circle" cx="519.1556588992032" cy="323.58097298180434" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="519.1556588992032" y="327.58097298180434" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">מ</text>
+      <text class="vertex-val" x="519.1556588992032" y="350.58097298180434" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">40</text>
+    </g>
+    <g class="tesseract-vertex vertex-13 outer-wall" id="vertex-13" data-index="13" data-char="ר" data-value="200">
+      <circle class="vertex-circle" cx="614.4801860185659" cy="254.4457513672478" r="14" fill="#1E293B" stroke="#D97706" stroke-width="1.8"  />
+      <text class="vertex-char" x="614.4801860185659" y="258.4457513672478" text-anchor="middle" font-family="'SBL Hebrew', 'David', 'Times New Roman', serif" font-size="12" font-weight="bold" fill="#F8FAFC">ר</text>
+      <text class="vertex-val" x="614.4801860185659" y="281.4457513672478" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">200</text>
+    </g>
+  </g>
+  <g class="tesseract-legend">
+    <rect x="40" y="735" width="720" height="48" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+    <circle cx="60" cy="759" r="8" fill="#7C3AED" stroke="#F59E0B" stroke-width="2" />
+    <text x="80" y="764" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Keystone Tav (0,0,1,0): [400] | Inner Sanctuary (5,6,9,10): (0,0,0,0) | Gray Ribbon: 3916</text>
+    <text x="740" y="764" text-anchor="end" font-family="monospace" font-size="14" font-weight="800" fill="#10B981">Dual Coupling: 6717</text>
+  </g>
+</svg>

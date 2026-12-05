@@ -1,0 +1,16 @@
+node_modules
+package-lock.json
+bun.lock
+dist
+out
+output.txt
+*.tgz
+data/*.db-wal
+data/*.db-shm
+data/tiledb/
+data/manuscripts/
+FINAL.xml
+coverage
+.DS_Store
+john-apocalypse/
+

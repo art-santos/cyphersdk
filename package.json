@@ -1,0 +1,79 @@
+{
+  "name": "geometry-root",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./core": {
+      "types": "./dist/core.d.ts",
+      "import": "./dist/core.js",
+      "require": "./dist/core.cjs"
+    },
+    "./ciphers": {
+      "types": "./dist/ciphers.d.ts",
+      "import": "./dist/ciphers.js",
+      "require": "./dist/ciphers.cjs"
+    },
+    "./recipes": {
+      "types": "./dist/recipes.d.ts",
+      "import": "./dist/recipes.js",
+      "require": "./dist/recipes.cjs"
+    },
+    "./visualization": {
+      "types": "./dist/visualization.d.ts",
+      "import": "./dist/visualization.js",
+      "require": "./dist/visualization.cjs"
+    }
+  },
+  "bin": {
+    "geometry-calc": "./cli.ts",
+    "geometry-dict": "./dict-cli.ts"
+  },
+  "scripts": {
+    "build": "tsup",
+    "build:ai": "tsup --silent && echo 'OK' || tsup",
+    "test": "bun test",
+    "test:ai": "bun test > /dev/null && echo 'OK' || bun test",
+    "typecheck": "bunx tsc -p ./tsconfig.json --noEmit",
+    "typecheck:ai": "bunx tsc -p ./tsconfig.json --noEmit > /dev/null && echo 'OK' || bunx tsc -p ./tsconfig.json --noEmit",
+    "game": "bun run ./cli.ts --serve",
+    "calc": "bun run ./cli.ts",
+    "start": "bun run ./cli.ts",
+    "download-dicts": "bun run ./scripts/download-dicts.ts",
+    "download-codices": "bun run ./scripts/download-codices.ts",
+    "ingest:final": "bun run ./scripts/ingest-final-xml.ts",
+    "dict": "bun run ./dict-cli.ts",
+    "serve": "bun run ./cli.ts --serve",
+    "reproduce:rev22": "bun run ./scripts/reproduce-revelation-22-21.ts",
+    "workspace:rev22": "bun run ./workspace/revelation-22-21/runner.ts",
+    "export:squares": "bun run ./scripts/export-geometric-squares-tiledb.ts",
+    "import:verse": "bun run ./scripts/import-verse.ts",
+    "tracker": "bun run ./scripts/track-changes.ts",
+    "postinstall": "node scripts/patch-ts-compat.cjs"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "@typesafe-ai/sdk": "^0.6.0",
+    "effect": "^3.22.2",
+    "mathjs": "^15.2.0",
+    "ml-matrix": "^6.15.0",
+    "plotly.js-dist-min": "^4.1.1",
+    "two.js": "^0.8.24",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.2",
+    "@types/two.js": "^0.7.9",
+    "@typescript/typescript6": "^6.0.2",
+    "tsup": "^8.5.1",
+    "typescript": "^7"
+  }
+}

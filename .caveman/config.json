@@ -1,0 +1,49 @@
+{
+  "name": "geometry-matrix-sdk",
+  "version": "1.0.0",
+  "mode": "direct",
+  "journal": {
+    "engine": "sqlite",
+    "path": ".caveman/journal.sqlite"
+  },
+  "budget": {
+    "maxIterationsPerTracerBullet": 5,
+    "onExhausted": "halt-for-intervention"
+  },
+  "concurrency": {
+    "maxParallelBatches": 5,
+    "mutexLockFile": ".git/opencode-commit.lock",
+    "mutexRetryLimit": 20,
+    "mutexRetryDelayMs": 250
+  },
+  "commit": {
+    "standard": "caveman-commit",
+    "pattern": "feat(sdk-{ticketSlug}): complete {tbSlug} [CI PASSED]"
+  },
+  "waves": {
+    "wave0": ["01-cleanup-frontend-artifacts", "02-global-axioms-domain-errors", "03-core-domain-vectors"],
+    "wave1": [
+      "04-morphological-spelling-engine",
+      "05-matrix-optics-toroidal-topology",
+      "06-cryptanalytic-profiling",
+      "07-turing-crib-dragging",
+      "08-paradigm-1-monoalphabetic",
+      "09-paradigm-2-homophonic",
+      "10-paradigm-3-polygraphic",
+      "11-paradigm-4-polyalphabetic",
+      "12-paradigm-5-mechanical-rotors",
+      "13-paradigm-6-fractionating",
+      "14-paradigm-7-transposition",
+      "15-paradigm-8-hermetic-grids",
+      "16-magic-squares-csp-solver",
+      "17-combinatorics-lazy-streams",
+      "18-phonetic-soundex-ai-filtration",
+      "19-negative-selection-sieve",
+      "20-positive-pattern-engine",
+      "21-branching-hypothesis-tree",
+      "22-executable-deciphering-recipes",
+      "23-rule-of-thirds-visualizer"
+    ],
+    "wave2": ["24-unified-sdk-client"]
+  }
+}

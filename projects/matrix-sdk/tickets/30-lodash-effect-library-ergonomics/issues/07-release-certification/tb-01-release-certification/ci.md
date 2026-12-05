@@ -1,0 +1,13 @@
+# Automated CI Step Gates: TB-192 Monorepo Final Quality Gate & Zero-Defect Release Certification
+
+## 1. Deterministic Step Gates
+- Gate 1: TypeScript compilation (`bun x tsc -p ./geometry/tsconfig.json --noEmit`).
+- Gate 2: Test runner (`bun test geometry/src/ci/quality-gate.test.ts`).
+- Gate 3: Zero-defect audit (0 instances of `: any`, `@ts-ignore`).
+
+---
+
+## 2. CI Completion Definition of Done
+```bash
+bun test geometry/src/ci/quality-gate.test.ts && bun x tsc -p ./geometry/tsconfig.json --noEmit
+```
